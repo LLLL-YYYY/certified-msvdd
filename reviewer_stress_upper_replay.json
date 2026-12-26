@@ -1,0 +1,198 @@
+{
+  "count": 24,
+  "contradictions": 0,
+  "records": [
+    {
+      "p": 2,
+      "dataset": "iris",
+      "replayed_upper": 0.7683681219028501,
+      "certificate": 0.7683681219028501,
+      "primal": 0.7683681219028502,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 2,
+      "dataset": "wine",
+      "replayed_upper": 0.9890611239206634,
+      "certificate": 0.9890611239206634,
+      "primal": 0.9890611239206635,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 2,
+      "dataset": "seeds",
+      "replayed_upper": 0.9090730874946762,
+      "certificate": 0.9090730874946762,
+      "primal": 0.9090730874946763,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 2,
+      "dataset": "glass",
+      "replayed_upper": 0.8917804259828741,
+      "certificate": 0.8917804259828741,
+      "primal": 0.8917804259828742,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 2,
+      "dataset": "heart",
+      "replayed_upper": 0.90781214135872,
+      "certificate": 0.90781214135872,
+      "primal": 0.9078121413587201,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 2,
+      "dataset": "ionosphere",
+      "replayed_upper": 0.8336828727013641,
+      "certificate": 0.8336828727013641,
+      "primal": 0.8336828727013642,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 2,
+      "dataset": "BCWO",
+      "replayed_upper": 0.9598869144931286,
+      "certificate": 0.9598869144931286,
+      "primal": 0.9598869144931287,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 2,
+      "dataset": "segment",
+      "replayed_upper": 1.6465823832355588,
+      "certificate": 1.6465823832355588,
+      "primal": 1.646582383235559,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 3,
+      "dataset": "iris",
+      "replayed_upper": 0.8140546221747631,
+      "certificate": 0.8140546221747631,
+      "primal": 0.8140546221747632,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 3,
+      "dataset": "wine",
+      "replayed_upper": 1.194518501651817,
+      "certificate": 1.194518501651817,
+      "primal": 1.1945185016518172,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 3,
+      "dataset": "seeds",
+      "replayed_upper": 1.1707373668829066,
+      "certificate": 1.1707373668829066,
+      "primal": 1.1707373668829069,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 3,
+      "dataset": "glass",
+      "replayed_upper": 1.0457150759067828,
+      "certificate": 1.0457150759067828,
+      "primal": 1.045715075906783,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 3,
+      "dataset": "heart",
+      "replayed_upper": 1.5451556338192478,
+      "certificate": 1.5451556338192478,
+      "primal": 1.545155633819248,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 3,
+      "dataset": "ionosphere",
+      "replayed_upper": 1.3372012017939416,
+      "certificate": 1.3372012017939416,
+      "primal": 1.3372012017939419,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 3,
+      "dataset": "BCWO",
+      "replayed_upper": 1.085020948786271,
+      "certificate": 1.085020948786271,
+      "primal": 1.0850209487862712,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 3,
+      "dataset": "segment",
+      "replayed_upper": 1.7175215350859554,
+      "certificate": 1.7175215350859554,
+      "primal": 1.7175215350859556,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 4,
+      "dataset": "iris",
+      "replayed_upper": 0.8117551735036865,
+      "certificate": 0.8117551735036865,
+      "primal": 0.8117551735036866,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 4,
+      "dataset": "wine",
+      "replayed_upper": 1.5133966956910365,
+      "certificate": 1.5133966956910365,
+      "primal": 1.5133966956910367,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 4,
+      "dataset": "seeds",
+      "replayed_upper": 1.212605498932017,
+      "certificate": 1.212605498932017,
+      "primal": 1.2126054989320172,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 4,
+      "dataset": "glass",
+      "replayed_upper": 1.342043165627747,
+      "certificate": 1.342043165627747,
+      "primal": 1.3420431656277472,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 4,
+      "dataset": "heart",
+      "replayed_upper": 1.5196332433585653,
+      "certificate": 1.5196332433585653,
+      "primal": 1.5196332433585655,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 4,
+      "dataset": "ionosphere",
+      "replayed_upper": 1.4968367602713624,
+      "certificate": 1.4968367602713624,
+      "primal": 1.4968367602713626,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 4,
+      "dataset": "BCWO",
+      "replayed_upper": 1.0762330116219645,
+      "certificate": 1.0762330116219645,
+      "primal": 1.0762330116219647,
+      "exact_cap_mass_support": true
+    },
+    {
+      "p": 4,
+      "dataset": "segment",
+      "replayed_upper": 1.7631063970253007,
+      "certificate": 1.7631063970253007,
+      "primal": 1.763106397025301,
+      "exact_cap_mass_support": true
+    }
+  ]
+}

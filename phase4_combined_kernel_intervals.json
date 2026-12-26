@@ -1,0 +1,66 @@
+[
+  {
+    "dataset": "iris",
+    "lower": 0.7612462332440034,
+    "upper": 0.7612467513290183,
+    "gap": 6.805743525137271e-07,
+    "lower_source": "cardinal_core_results.jsonl",
+    "upper_source": "phase3_combined_kernel_intervals.json"
+  },
+  {
+    "dataset": "wine",
+    "lower": 0.955991577194559,
+    "upper": 0.9559922845341012,
+    "gap": 7.399008901171064e-07,
+    "lower_source": "phase3_combined_kernel_intervals.json",
+    "upper_source": "phase3_combined_kernel_intervals.json"
+  },
+  {
+    "dataset": "seeds",
+    "lower": 0.8924995152588474,
+    "upper": 0.8925001115108323,
+    "gap": 6.680693673947296e-07,
+    "lower_source": "phase3_combined_kernel_intervals.json",
+    "upper_source": "phase3_combined_kernel_intervals.json"
+  },
+  {
+    "dataset": "glass",
+    "lower": 0.92093481308831,
+    "upper": 0.9209353341334809,
+    "gap": 5.657782382607616e-07,
+    "lower_source": "phase3_combined_kernel_intervals.json",
+    "upper_source": "phase3_combined_kernel_intervals.json"
+  },
+  {
+    "dataset": "heart",
+    "lower": 0.8848596523554564,
+    "upper": 0.8848601547291722,
+    "gap": 5.677436295039649e-07,
+    "lower_source": "phase3_combined_kernel_intervals.json",
+    "upper_source": "phase3_combined_kernel_intervals.json"
+  },
+  {
+    "dataset": "ionosphere",
+    "lower": 0.8349310588091611,
+    "upper": 0.8349316647343917,
+    "gap": 7.257183506742194e-07,
+    "lower_source": "phase3_combined_kernel_intervals.json",
+    "upper_source": "phase3_combined_kernel_intervals.json"
+  },
+  {
+    "dataset": "BCWO",
+    "lower": 0.9407759891276828,
+    "upper": 0.9812067355103617,
+    "gap": 0.041205125198869985,
+    "lower_source": "phase3_combined_kernel_intervals.json",
+    "upper_source": "phase3_combined_kernel_intervals.json"
+  },
+  {
+    "dataset": "segment",
+    "lower": 0.9096434246748685,
+    "upper": 0.9194896496451087,
+    "gap": 0.010708358679230963,
+    "lower_source": "conditional_core_table_results.jsonl",
+    "upper_source": "phase3_combined_kernel_intervals.json"
+  }
+]

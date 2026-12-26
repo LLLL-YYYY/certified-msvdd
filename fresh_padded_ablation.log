@@ -1,0 +1,4 @@
+BCWO conditional_core_table timelimit 0.05041100518790475 24.729131028999745
+BCWO fresh_padded_projection timelimit 9.235831885574025e-07 24.729130104999967
+segment fresh_padded_projection timelimit 0.2873828636617837 27.284973377999904
+segment conditional_core_table timelimit 0.28448314557037857 27.28419968099979

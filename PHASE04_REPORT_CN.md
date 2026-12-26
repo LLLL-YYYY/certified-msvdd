@@ -1,0 +1,27 @@
+# Phase04 实验检查与定向：原MSVDD精确求解显著突破，但检测未全面超越
+
+2026-12-25。当前研究不是ASW、CRAFT等其他稿。原始对标为 Blanco et al. *A mathematical optimization approach to multisphere support vector data description*, Pattern Recognition 180 (2026), 114292, https://doi.org/10.1016/j.patcog.2026.114292。阶段4是科研检查点，非投稿终稿。
+
+## 1. 核心理论与新原问题证书
+针对先前尚未闭合的核实例，提出条件core allocation表与半径预算条件填充。给小核心T任一完整归属S，其代价下界为F(S)+F(T\S)，F是原软球目标的可行对偶下界；核模型中放宽原完整模型最小组占用只作为lower，原目标upper始终保留这一约束与真实完整数据。存储二进制归属的每个下界，并把未分配标为第三状态，对每个自由位执行 min 传播，得到任何部分归属条件下的严格核心证书。未分配位不是单独加总不可兼容下界，多点分配一致性始终保留。全局lower=max(联合质量证书,条件核心证书)。不相交多个核心以1/k半径预算、各C_eff≤kC条件填充，权重总和≤1、每点预算≤原C，向下求和；不完整核心集的其余点贡献0。又加入核心组0占用数维度及外部点条件已分配数，多个不交核心用min-plus整数个数DP耦合全尺寸profile（不能分别选择不兼容组占用）。全部上下界使用原整数距离/向外网格规则。独立Fraction验证：8,748个条件核心、8,748个不交预算、20,590个核心占用/整体耦合检查，零矛盾；后者12,216比独立min严格强。曾经保存JSON时numpy int64序列化失败，修正并重跑成功；计算验证未伪造。
+
+## 2. 原论文同一核优化模型、完整真实输入、公平同机结果
+8原真实完整5% rep1矩阵，C=.1,p=2,RBF带宽为固定训练中位距离，真实每球至少ceil(1/C)，alpha_i<=C z_i, sum alpha=1。对比同机SCIP 10.0开放优化器的同一数学模型：显式PSD特征因子，重构K最大误差1.80e-14，安全bigM，原约束；baseline送入同一deterministic warm feasible，8/8接受。SCIP浮点数值界限，不称严格证书；不使用不同目标或过期Gurobi许可证。各自搜索预算12秒，候选表构建算在其中，baseline优化器另有建模/热启动时间，均记录真实总wall（RBF网格构建共享计时及加回）。Baseline 0/8收敛，候选6/8严格区间，8/8下界更高、8/8上界不劣于SCIP至1e-6数值容差；因原目标非负，SCIP负无穷/负dual统一用max(0,dual)计算与我们**相同normalized gap=(upper-lower)/upper**，不能直接对比SCIP内置gap分母。平均normalized gap 94.11497%→4.81000%，平均含网格build总wall 12.99629→6.75607秒。不同实例未完全求解，禁止纯speedup声称所有全局目标完成；6/8精确的区间宽度小于1e-6量级。原始逐对比见phase4_kernel_same_model_comparison.csv及scip_kernel_full_results.jsonl。
+重测三个难例同24秒搜索，新的条件core table在Iris达到6.84e-7数值区间（含网格7.00s，旧相同24秒gap8.08%）；BCWO gap5.05% vs12.66%；Segment gap28.47% vs38.16%。另核占用条件变体和65秒support-core对BCWO、Segment无强于Phase03已有结果的进一步闭合作用，保留记录；不要拼接称同一轮速度。累计相同目标所有合法下界/上界取max/min，8个核完整矩阵6/8闭合，剩下BCWO4.1205%和Segment1.0708%（新下界与先前已证上界合并），累计平均gap约0.6490%。原数学优化任务取得明确大幅度优势，但不是修改真实目标最优值，不是分类AUC全面优势。
+
+## 3. 新异质cap预算扩展（明确不同训练目标）
+训练点先验q_i为局部对偶响应排名的固定正整数，C_i=nC*q_i/sum q_i为有理数，保持总罚项预算nC；目标为sum R_j+sum_i C_i xi_i。每点可行对偶质量限制a_i<=C_i，总和<=1。允许任意Hilbert-space centre（规范化中心权重不强加错误a_i<=C_i约束，组总cap<1时尤为重要），空球/至多p球在原加权primal允许，MISOCO恰好p非空也不损失最优，因为多余球可拆出单点零代价且原剩余球代价不升；核模型此**新加权primal**不等于原核限制每球sum C_i≥1。比较时同一新目标，不借原论文其他目标取胜。未来候选权重向量按每点cap或剩余质量分配，任意r个候选的top-r质量总和作保守分母、加上old-old/old-new/加权new-new前缀；固定组大小保留精确容量分配，分母取真实质量上界，以对所有未来归属有效。支持点中心权重精确有理、距离上下界和逐点C_i罚项全精确计算；原预算约束不改。核心限制保留原C_i（B_sub=B*sum q_sub/sum q），不能对subset重新标准化。
+独立Fraction KKT检查20个模型（线性/非线性有理Hilbert）、960子集、960划分、26,430条件下界零矛盾；12个核心限制与完整可行上界独立零矛盾。Gurobi14合法受限许可同一加权线性/核模型8数据×2=16组18行固定切片，C=.2,p2,5秒搜索；16/16双方完成，16/16候选更快，探索性median 3.0701倍，候选最大相对gap约1.009e-6，原目标误差约1e-6，不虚称最小值更优。完整8真实×2 RBF/线性C=.1加权模型12秒探索：线性3/8严格区间，平均gap9.3967%；核2/8，均值9.6626%；不把不同目标值和原论文比较。此扩展证明通用性，但加权学习独立验证未支持全面检测提升（见下）。
+
+## 4. 最重要的独立检测验证与出处修正
+预冻结的local_dual budget、同预算radius、unit、kNN、avg kNN、LOF、OCSVM、iForest等，在新ADBench真实数据固定十次30/20/50分层、原污染、train-only范围放缩、仅validation选择参数。全部候选原始记录（包括val/test/AP、训练/划分索引）见phase4_holdout.jsonl。实际70/70成功。起初预定的6_cardio与Phase02 7_Cardiotocography同源UCI CTG，虽然前者1831×21标准化/后者2114×21且去重逐行不同，不能把同源当独立（https://archive.ics.uci.edu/dataset/193/cardiotocography ，ADBench官方仓库issue讨论 https://github.com/Minqi824/ADBench/issues/27）。保留Cardio为相关敏感性，不纳入独立主结论，并固定补充之前未见的27_PageBlocks，只因为源独立而非结果；所有ADBench固定commit 3dac8221081e190f157d78e93bfa8867f90d0965，逐blob匹配。最终6个源互不重复（fault,musk,PageBlocks,SpamBase,speech,Wilt），60折独立；没有删减低结果。
+真正独立60折AUROC/AP：local_dual **.670796/.400881**，simple radius .672198/.402337，unit relative .668528/.363679，unit raw .676814/.364290，kNN .694836/.433333，avg kNN .703803/.429195，LOF .638403/.253803，OCSVM .637001/.360891，iForest .682323/.412459。local_dual vs radius AUROC −.001402，6数据簇bootstrap95%[−.004303,+.000306]、Wilcoxon p=.3125，24胜36负；vs avg kNN −.033007（95%[−.078706,+.009806]），23胜37负。不是全面超越；局部duals在此前160开发划分的 .93425只有小且非显著增益，现在不能包装为新的检测SOTA。此前不同模型在若干数据集合平均改善不能替代独立实证。Phase4_holdout_summary.json保留每法及统计。
+
+## 5. 推荐的路线（需用户决策，停止无限自动试权重）
+此前三轮最稳的贡献确实是**同原数学问题的更强全局优化证书和更低等预算最优性间隙**，并且同机完整核6/8精确 vs 开放MISOCO基线0/8。检测方面反复白化、局部先验、加权和交叉拟合，在独立验证仍不如强邻域基线。故不建议把稿件宣传为全面提高异常检测AUC，也不能保证一区接受。若以最大化真实一区录用机会为准，我推荐锁定精确优化方法稿：拟标题 *Conditional dual-mass certificates for exact multisphere support vector data description*，贡献为条件多点联合质量、全剖面容量、条件核心与有理上下界的集成；围绕真实原优化目标与可验证全局区间，分类只作忠实的应用分析。仍要继续补足独立的新颖性全文审核、原作者同硬件合法商业求解器完整数据或透明说明只能开放SCIP、完整原32×5求解规模比较的代表性与统计、更多变量p及C、等目标/等预算、相关最新算法、完整消融、PR写作/格式、真实作者与AI披露。若用户坚持所有真实分类指标也全面超越，建议换一个更适合新机制且有充分科学可比空间的2026一区论文，而非继续盲目调本问题权重。
+相关最新研究需区别目标：2026 SWAT exact min-sum-radii graph metrics https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SWAT.2026.26；IPEC mergeable sum radii https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2026.10；平方半径近似 arXiv:2412.16327（近似硬覆盖不同于软margin）；MSSC exact SOS-SDP arXiv:2104.11542（均方聚类不同）。普通branch-and-bound、anchor symmetry、packing等本身已有先行工作，不声称泛化首创。2026 DVM-AD等污染协议不同，仍需真正匹配核验；超越其已发表AUC尚无证据。
+
+### 隔离重复计时（最后一次独立顺序运行）
+预定Wine 41行、Ionosphere 71行、Segment 312行三个规模层级；独立、单线程、三个重复，交替执行候选/SCIP次序，同8秒搜索预算，网格构建时间加回；每个配对含同确定热启动且SCIP接受。18/18运行完成日志。Wine三次均向外gap7.3990e-7，SCIP三次限时normalized gap91.4709%；真实总wall中位 4.0360 vs 8.0909秒（SCIP未收敛，不能称到同精确目标速度倍数）。Ionosphere三次均gap7.2572e-7，SCIP三次限时界非正/normalized gap100%；中位5.4441 vs11.0086秒。Segment候选三次限时gap31.6849%、31.7149%、32.0210%，SCIP三次限时100%；中位11.3988 vs13.1331秒。都未收敛的Segment只比较预算内界和时间，不能宣称精确求解结束。原始18行记录 repeated_isolated_results.jsonl。
+
+术语说明：独立60折学习筛选仍使用冻结连续先验w（总预算mean=1）；本轮严格异质cap求解器采用其2^20整数权重定型的明确定义有理目标，以小规模和完整训练集数值证书检验该目标，不以连续启发式检测学习实验冒充异质精确求解后的预测。由于冻结连续先验已在新独立折落后、相对简单radius消融没有独立改善，不建议再对同一外部panel微调权重；新的整数模型也不称检测SOTA。

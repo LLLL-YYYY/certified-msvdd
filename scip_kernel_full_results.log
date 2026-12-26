@@ -1,0 +1,16 @@
+iris conditional_core_table interval_complete 6.836669437570101e-07 7.166672308999978 None
+iris scip_kernel_original timelimit 27.870391733280268 12.115985287000058 True
+wine conditional_core_table interval_complete 7.399008901171064e-07 3.855539196000109 None
+wine scip_kernel_original timelimit 10.72456296344317 12.094332333000011 True
+seeds conditional_core_table interval_complete 6.680693673947296e-07 3.068972675999703 None
+seeds scip_kernel_original timelimit 6.0449125833770445 12.104881379999824 True
+glass conditional_core_table interval_complete 5.657782382607616e-07 2.514342918000011 None
+glass scip_kernel_original timelimit 5.871537136695231 12.149805087999994 True
+heart conditional_core_table interval_complete 5.677436295039649e-07 2.295269721000068 None
+heart scip_kernel_original timelimit 14.773064823025937 12.157945701000017 True
+ionosphere conditional_core_table interval_complete 7.257183506742194e-07 5.966213110000126 None
+ionosphere scip_kernel_original timelimit 1e+20 12.310496495000052 True
+BCWO conditional_core_table timelimit 0.08431142069337194 12.721623909000073 None
+BCWO scip_kernel_original timelimit 1e+20 13.099942639000119 True
+segment conditional_core_table timelimit 0.3004850115821466 16.459909185999777 None
+segment scip_kernel_original timelimit 1e+20 17.936944827999923 True

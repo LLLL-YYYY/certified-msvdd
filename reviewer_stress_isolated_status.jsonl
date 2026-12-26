@@ -1,0 +1,10 @@
+{"p": 3, "dataset": "BCWO", "status": "external_timeout"}
+{"p": 3, "dataset": "segment", "status": 0}
+{"p": 4, "dataset": "iris", "status": 0}
+{"p": 4, "dataset": "wine", "status": 0}
+{"p": 4, "dataset": "seeds", "status": 0}
+{"p": 4, "dataset": "glass", "status": 0}
+{"p": 4, "dataset": "heart", "status": 0}
+{"p": 4, "dataset": "ionosphere", "status": 0}
+{"p": 4, "dataset": "BCWO", "status": "external_timeout"}
+{"p": 4, "dataset": "segment", "status": 0}

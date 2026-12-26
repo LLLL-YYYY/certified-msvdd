@@ -1,0 +1,157 @@
+A iris 2 0.05 ours interval_complete 6.304938042796747e-07 4.341426485999818
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+A iris 2 0.05 scip timelimit 0.9329564756239406 8.095363729999917
+A wine 2 0.05 scip timelimit 0.9055529054926129 8.072757666000143
+A wine 2 0.05 ours interval_complete 6.466400351793145e-07 4.4270841960001235
+A seeds 2 0.05 ours interval_complete 6.461262677896845e-07 3.0818519399999786
+A seeds 2 0.05 scip timelimit 0.9522939623195964 8.081495188999725
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+A glass 2 0.05 scip timelimit 1.0 8.130336206999345
+A glass 2 0.05 ours interval_complete 6.174166613823077e-07 3.6160034859994994
+A heart 2 0.05 ours interval_complete 7.246989623395975e-07 1.3168546670003707
+A heart 2 0.05 scip timelimit 0.9492904073508667 8.095875079000052
+A ionosphere 2 0.05 scip timelimit 0.9748814703221991 8.193477474000247
+A ionosphere 2 0.05 ours interval_complete 6.687687510490063e-07 3.5524987780004267
+A BCWO 2 0.05 padded timelimit 0.46695949694959776 8.703304210999704
+A BCWO 2 0.05 ours interval_complete 1.0201139483404185e-06 8.050026759000048
+A BCWO 2 0.05 scip timelimit 0.7505867301212333 8.772745007999674
+A segment 2 0.05 scip timelimit 1.0 11.641651333999562
+A segment 2 0.05 padded timelimit 0.44589614213126383 11.32987794399969
+A segment 2 0.05 ours timelimit 0.4448994737811378 11.3280001979997
+A iris 2 0.1 ours interval_complete 5.772936242989041e-07 1.7925498049999078
+A iris 2 0.1 scip timelimit 0.8353092010317192 8.104756923999958
+A wine 2 0.1 scip timelimit 0.9174644287742586 8.085296740000103
+A wine 2 0.1 ours timelimit 0.05431886294690364 8.062364620000153
+A seeds 2 0.1 ours interval_complete 7.398007136626194e-07 2.8180562289999216
+A seeds 2 0.1 scip timelimit 0.957476379519183 8.08996427699958
+A glass 2 0.1 scip timelimit 0.8018401556726156 8.119150681000065
+A glass 2 0.1 ours interval_complete 7.023888537117688e-07 5.72016290900001
+A heart 2 0.1 ours interval_complete 7.555500165452614e-07 1.4027815480003483
+A heart 2 0.1 scip timelimit 0.9285485152106081 8.106228346000535
+A ionosphere 2 0.1 scip timelimit 0.8907518410935616 8.219719830000031
+A ionosphere 2 0.1 ours interval_complete 6.583877976355546e-07 7.775043605999599
+A BCWO 2 0.1 ours timelimit 0.46519793795891357 8.767370022999785
+A BCWO 2 0.1 scip timelimit 0.7707561229844576 8.843065398999897
+A BCWO 2 0.1 padded timelimit 0.4665042670299696 8.767180632999953
+A segment 2 0.1 padded timelimit 0.004255957655987575 11.451034097000047
+A segment 2 0.1 scip timelimit 1.0 11.847639574999903
+A segment 2 0.1 ours timelimit 0.21664799234600918 11.450588507999782
+A iris 2 0.15 ours interval_complete 7.241800498693741e-07 2.5817535750002207
+A iris 2 0.15 scip timelimit 0.9173285625667316 8.110195912000563
+A wine 2 0.15 scip timelimit 0.9582878878249582 8.090644738000265
+A wine 2 0.15 ours interval_complete 6.064434124287622e-07 1.8962726469999325
+A seeds 2 0.15 ours interval_complete 6.868591626257643e-07 6.171776512999713
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+A seeds 2 0.15 scip timelimit 0.9699325361251382 8.10197516800008
+A glass 2 0.15 scip timelimit 0.6178216623857566 8.144286315000045
+A glass 2 0.15 ours interval_complete 6.310151734872744e-07 5.407421842000076
+A heart 2 0.15 ours interval_complete 5.580420612493205e-07 1.900464049999755
+A heart 2 0.15 scip timelimit 0.9337612174371873 8.117410704999656
+A ionosphere 2 0.15 scip timelimit 0.8969920300376992 8.232961171999705
+A ionosphere 2 0.15 ours interval_complete 5.658842605163211e-07 3.2968736449997778
+A BCWO 2 0.15 ours timelimit 0.4713106241300335 8.873919301000115
+A BCWO 2 0.15 padded timelimit 0.46380090149250214 8.874700962000134
+A BCWO 2 0.15 scip timelimit 0.8399015755208763 8.960976373999983
+A segment 2 0.15 scip timelimit 1.0 12.251459946999603
+A segment 2 0.15 ours timelimit 0.4483182758219311 11.893907517000116
+A segment 2 0.15 padded timelimit 0.4215112412455092 11.896016606999638
+A iris 2 0.2 ours interval_complete 7.011039748625022e-07 4.236112620000313
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+A iris 2 0.2 scip timelimit 0.939335298858133 8.118119487000513
+A wine 2 0.2 scip timelimit 0.9623529974536328 8.098009982999429
+A wine 2 0.2 ours timelimit 0.011047765776268738 8.075982419999946
+A seeds 2 0.2 ours interval_complete 6.453080314740036e-07 6.074385594999967
+A seeds 2 0.2 scip timelimit 0.940530757501904 8.114950873999987
+A glass 2 0.2 scip timelimit 0.9033511630674123 8.14708278399985
+A glass 2 0.2 ours interval_complete 6.277717249720423e-07 2.694658514999901
+A heart 2 0.2 ours interval_complete 7.180345358526898e-07 2.7117936979998376
+A heart 2 0.2 scip timelimit 0.9605307995135248 8.129165539000041
+A ionosphere 2 0.2 scip timelimit 0.9064817531169275 8.267432861000543
+A ionosphere 2 0.2 ours interval_complete 6.091034923932545e-07 2.9942255840001053
+A BCWO 2 0.2 padded timelimit 0.04722902168504579 8.891489668999839
+A BCWO 2 0.2 ours timelimit 0.10000577336176006 8.886130840000078
+A BCWO 2 0.2 scip timelimit 0.8659001250367658 9.101636019000125
+A segment 2 0.2 scip timelimit 1.0 12.655839956000364
+A segment 2 0.2 padded timelimit 0.3802094887935794 12.257181581000623
+A segment 2 0.2 ours timelimit 0.4052682665197608 12.253470658000424
+B iris 1 0.05 ours timelimit 0.1707506811172171 8.076543908000076
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+B iris 1 0.05 scip timelimit 1.0 8.106239105999975
+B wine 1 0.05 scip timelimit 0.9953289758628395 8.092840700000124
+B wine 1 0.05 ours timelimit 0.04502005248027262 8.05891433600027
+B seeds 1 0.05 ours timelimit 0.19615983226728978 8.070512301000235
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+B seeds 1 0.05 scip timelimit 1.0 8.09239748500022
+B glass 1 0.05 scip timelimit 0.9862728544651918 8.135411218999707
+B glass 1 0.05 ours timelimit 0.009558836139011017 8.091776255999775
+B heart 1 0.05 ours timelimit 0.2689523289961276 8.075272340000083
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+B heart 1 0.05 scip timelimit 1.0 8.103491664000103
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+B ionosphere 1 0.05 scip timelimit 1.0 8.209111952000057
+B ionosphere 1 0.05 ours timelimit 0.34748870218605354 8.167700357000285
+B BCWO 1 0.05 ours timelimit 0.2836223347876826 8.69319524399998
+B BCWO 1 0.05 scip timelimit 0.9512889381915972 8.882542208999894
+B segment 1 0.05 scip timelimit 1.0 12.002117921999343
+B segment 1 0.05 ours timelimit 0.6103807650524326 11.297878718999982
+C 12_fault 1 None ours interval_complete 7.357024120170414e-07 4.140718167999694
+C 12_fault 1 None scip timelimit 1.0 8.266215416999785
+C 12_fault 2 None scip timelimit 0.9784420840381113 8.274145944999418
+C 12_fault 2 None ours interval_complete 7.566839816101492e-07 4.949686622999707
+C 12_fault 3 None ours interval_complete 8.655517036473388e-07 5.943449692000286
+C 12_fault 3 None scip timelimit 1.0 8.260486616000435
+C 25_musk 1 None scip timelimit 0.9915893826469891 8.262011646000246
+C 25_musk 1 None ours interval_complete 9.065357645202002e-07 5.593503515000066
+C 25_musk 2 None ours interval_complete 8.036059783514591e-07 3.0174738709997655
+C 25_musk 2 None scip timelimit 1.0 8.253309926999918
+C 25_musk 3 None scip timelimit 1.0 8.251565694999499
+C 25_musk 3 None ours interval_complete 7.759072686368143e-07 5.927290389000063
+C 27_PageBlocks 1 None ours timelimit 0.02398862483252556 8.218082858999878
+C 27_PageBlocks 1 None scip timelimit 0.8380006992496969 8.270341884000118
+C 27_PageBlocks 2 None scip timelimit 0.8681096209090319 8.262449808999918
+C 27_PageBlocks 2 None ours interval_complete 6.957474136195791e-07 4.555772938000246
+C 27_PageBlocks 3 None ours interval_complete 6.597318077613579e-07 6.6010844099996575
+C 27_PageBlocks 3 None scip timelimit 0.7804646890364508 8.255757681999512
+C 35_SpamBase 1 None scip timelimit 0.867916087326337 8.280074772999797
+C 35_SpamBase 1 None ours interval_complete 6.784474425441996e-07 6.946470078999482
+C 35_SpamBase 2 None ours timelimit 0.012878205320586741 8.222832493000169
+C 35_SpamBase 2 None scip timelimit 0.7029377870271315 8.270769928999925
+C 35_SpamBase 3 None scip timelimit 0.8896249516365532 8.274078699000256
+C 35_SpamBase 3 None ours interval_complete 5.993443857522342e-07 5.470835488000375
+C 36_speech 1 None ours timelimit 0.03685144792612808 8.218783444999644
+C 36_speech 1 None scip timelimit 0.8821898189392057 8.286086800999783
+C 36_speech 2 None scip timelimit 0.9514893359806718 8.276611584999955
+C 36_speech 2 None ours timelimit 0.02928001674993608 8.21896169000047
+C 36_speech 3 None ours timelimit 0.04930873073486834 8.221137861999978
+C 36_speech 3 None scip timelimit 0.9196255749011918 8.270449516999633
+C 44_Wilt 1 None scip timelimit 0.9309588727377811 8.265278371000022
+C 44_Wilt 1 None ours interval_complete 7.481078841812781e-07 2.932312087000355
+C 44_Wilt 2 None ours interval_complete 5.663230467642552e-07 4.076483116000418
+C 44_Wilt 2 None scip timelimit 0.9232646716918207 8.258606667000095
+C 44_Wilt 3 None scip timelimit 0.9396002410253441 8.316280075000577
+C 44_Wilt 3 None ours interval_complete 7.538590063935561e-07 8.21498489600026

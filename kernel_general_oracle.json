@@ -1,0 +1,94 @@
+{
+  "cases": [
+    {
+      "k": 0,
+      "n": 8,
+      "p": 4,
+      "C": "1/2",
+      "assignments": 2520,
+      "exact": "5/8",
+      "lower": 0.6249999999999998,
+      "upper": 0.6250000000000001,
+      "status": "interval_complete"
+    },
+    {
+      "k": 1,
+      "n": 9,
+      "p": 4,
+      "C": "1/2",
+      "assignments": 30240,
+      "exact": "17/64",
+      "lower": 0.26562499999999994,
+      "upper": 0.26562500000000006,
+      "status": "interval_complete"
+    },
+    {
+      "k": 2,
+      "n": 8,
+      "p": 4,
+      "C": "3/5",
+      "assignments": 2520,
+      "exact": "21/32",
+      "lower": 0.6562499999999999,
+      "upper": 0.6562500000000001,
+      "status": "interval_complete"
+    },
+    {
+      "k": 3,
+      "n": 9,
+      "p": 4,
+      "C": "3/5",
+      "assignments": 30240,
+      "exact": "33/64",
+      "lower": 0.5156249999999996,
+      "upper": 0.5156250000000001,
+      "status": "interval_complete"
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "p": 4,
+      "C": "1/2",
+      "assignments": 2520,
+      "exact": "9/64",
+      "lower": 0.14062499999999997,
+      "upper": 0.14062500000000003,
+      "status": "interval_complete"
+    },
+    {
+      "k": 5,
+      "n": 9,
+      "p": 4,
+      "C": "1/2",
+      "assignments": 30240,
+      "exact": "31/64",
+      "lower": 0.48437499999999994,
+      "upper": 0.48437500000000006,
+      "status": "interval_complete"
+    },
+    {
+      "k": 6,
+      "n": 8,
+      "p": 4,
+      "C": "3/5",
+      "assignments": 2520,
+      "exact": "27/64",
+      "lower": 0.42187499999999994,
+      "upper": 0.42187500000000006,
+      "status": "interval_complete"
+    },
+    {
+      "k": 7,
+      "n": 9,
+      "p": 4,
+      "C": "3/5",
+      "assignments": 30240,
+      "exact": "39/64",
+      "lower": 0.6093749999999999,
+      "upper": 0.6093750035762788,
+      "status": "interval_complete"
+    }
+  ],
+  "assignments": 131040,
+  "contradictions": 0
+}

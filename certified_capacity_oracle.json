@@ -1,0 +1,6 @@
+{
+  "exact_capacity_checks": 231,
+  "large_integer_checks": 119,
+  "negative_cycle_repairs": 28,
+  "contradictions": 0
+}

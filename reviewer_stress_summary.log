@@ -1,0 +1,83 @@
+{
+  "2": {
+    "n": 8,
+    "wins": 8,
+    "ties": 0,
+    "losses": 0,
+    "candidate_gap_mean": 0.05562328149153421,
+    "reference_common_gap_mean": 0.6952222050958792,
+    "reference_native_gap_mean": 0.6936397635717737,
+    "strict": 6,
+    "ref_optimal": 0,
+    "original_warm_admitted": 8,
+    "transfer_admitted": 6,
+    "nonadmitted_already_equal": 2,
+    "interval_discrepancies": 0,
+    "candidate_total_mean": 5.01486632724999,
+    "reference_total_mean": 24.683114663124996
+  },
+  "3": {
+    "n": 7,
+    "wins": 7,
+    "ties": 0,
+    "losses": 0,
+    "candidate_gap_mean": 0.23551459483162757,
+    "reference_common_gap_mean": 1.0,
+    "reference_native_gap_mean": 1.0,
+    "strict": 0,
+    "ref_optimal": 0,
+    "original_warm_admitted": 7,
+    "transfer_admitted": 0,
+    "nonadmitted_already_equal": 7,
+    "interval_discrepancies": 0,
+    "candidate_total_mean": 8.588907755000012,
+    "reference_total_mean": 24.79760117099997
+  },
+  "4": {
+    "n": 7,
+    "wins": 7,
+    "ties": 0,
+    "losses": 0,
+    "candidate_gap_mean": 0.24543288147800202,
+    "reference_common_gap_mean": 1.0,
+    "reference_native_gap_mean": 1.0,
+    "strict": 0,
+    "ref_optimal": 0,
+    "original_warm_admitted": 7,
+    "transfer_admitted": 0,
+    "nonadmitted_already_equal": 7,
+    "interval_discrepancies": 0,
+    "candidate_total_mean": 8.560898572714336,
+    "reference_total_mean": 24.759200324714325
+  },
+  "all": {
+    "n": 22,
+    "wins": 22,
+    "ties": 0,
+    "losses": 0,
+    "candidate_gap_mean": 0.17325539027725825,
+    "reference_common_gap_mean": 0.8891717109439561,
+    "reference_native_gap_mean": 0.8885962776624633,
+    "strict": 6,
+    "ref_optimal": 0,
+    "original_warm_admitted": 22,
+    "transfer_admitted": 6,
+    "nonadmitted_already_equal": 16,
+    "interval_discrepancies": 0,
+    "candidate_total_mean": 7.280344314181835,
+    "reference_total_mean": 24.7437512625
+  },
+  "intended": 24,
+  "unavailable_reference": [
+    {
+      "p": 3,
+      "dataset": "BCWO",
+      "reason": "reference process did not return a numerical interval; native heap failure/outer timeout retained in execution log"
+    },
+    {
+      "p": 4,
+      "dataset": "BCWO",
+      "reason": "reference process did not return a numerical interval; native heap failure/outer timeout retained in execution log"
+    }
+  ]
+}

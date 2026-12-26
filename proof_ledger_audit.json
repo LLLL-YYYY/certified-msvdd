@@ -1,0 +1,90 @@
+[
+  {
+    "dataset": "BCWO",
+    "closed": 14455,
+    "open": 0,
+    "failed": 0,
+    "coverage_partition_verified": true,
+    "all_pruned_witnesses_valid": true,
+    "target": 0.9810634941668515,
+    "min_verified_bound": 0.9810634951668518,
+    "global_target_certified": true
+  },
+  {
+    "dataset": "glass",
+    "closed": 2119,
+    "open": 0,
+    "failed": 0,
+    "coverage_partition_verified": true,
+    "all_pruned_witnesses_valid": true,
+    "target": 0.92093481208831,
+    "min_verified_bound": 0.9209348130883104,
+    "global_target_certified": true
+  },
+  {
+    "dataset": "heart",
+    "closed": 6133,
+    "open": 0,
+    "failed": 0,
+    "coverage_partition_verified": true,
+    "all_pruned_witnesses_valid": true,
+    "target": 0.8848596513554564,
+    "min_verified_bound": 0.8848596530090818,
+    "global_target_certified": true
+  },
+  {
+    "dataset": "ionosphere",
+    "closed": 2753,
+    "open": 0,
+    "failed": 0,
+    "coverage_partition_verified": true,
+    "all_pruned_witnesses_valid": true,
+    "target": 0.8349310578091611,
+    "min_verified_bound": 0.834931063668002,
+    "global_target_certified": true
+  },
+  {
+    "dataset": "iris",
+    "closed": 6284,
+    "open": 0,
+    "failed": 0,
+    "coverage_partition_verified": true,
+    "all_pruned_witnesses_valid": true,
+    "target": 0.761246004307202,
+    "min_verified_bound": 0.7612462308897787,
+    "global_target_certified": true
+  },
+  {
+    "dataset": "seeds",
+    "closed": 6223,
+    "open": 0,
+    "failed": 0,
+    "coverage_partition_verified": true,
+    "all_pruned_witnesses_valid": true,
+    "target": 0.8924995142588474,
+    "min_verified_bound": 0.8924995152588479,
+    "global_target_certified": true
+  },
+  {
+    "dataset": "segment",
+    "closed": 4687,
+    "open": 0,
+    "failed": 0,
+    "coverage_partition_verified": true,
+    "all_pruned_witnesses_valid": true,
+    "target": 0.911508592616523,
+    "min_verified_bound": 0.9115085936165231,
+    "global_target_certified": true
+  },
+  {
+    "dataset": "wine",
+    "closed": 5411,
+    "open": 0,
+    "failed": 0,
+    "coverage_partition_verified": true,
+    "all_pruned_witnesses_valid": true,
+    "target": 0.955991576194559,
+    "min_verified_bound": 0.9559915765340281,
+    "global_target_certified": true
+  }
+]

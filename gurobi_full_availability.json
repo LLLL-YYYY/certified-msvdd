@@ -1,0 +1,1 @@
+{"status": "blocked", "error_number": 10010, "error": "Model too large for size-limited license; visit https://gurobi.com/unrestricted for more information", "n": 47, "source": "author_source/RDB/Data_iris/data_train_47_0.05_1.npy", "p": 2, "C": 0.1, "sigma": 1.73499774024909}

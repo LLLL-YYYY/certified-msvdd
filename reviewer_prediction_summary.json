@@ -1,0 +1,396 @@
+{
+  "n_splits": 80,
+  "n_sources": 8,
+  "metrics": {
+    "warm_msvdd": {
+      "val_auc": 0.9181213173400675,
+      "val_ap": 0.6095073957921422,
+      "test_auc": 0.869676084641824,
+      "test_ap": 0.5169350718569978
+    },
+    "refined_msvdd": {
+      "val_auc": 0.9070368028961779,
+      "val_ap": 0.599894913975713,
+      "test_auc": 0.8717469779529647,
+      "test_ap": 0.5114767804007082
+    },
+    "validation_choice": {
+      "val_auc": 0.9217442569005069,
+      "val_ap": 0.6239050987835952,
+      "test_auc": 0.8729649386449635,
+      "test_ap": 0.5192511435156345,
+      "refined_selected": 5
+    },
+    "knn": {
+      "val_auc": 0.9738339117074041,
+      "val_ap": 0.8137978831748566,
+      "test_auc": 0.9460078673151229,
+      "test_ap": 0.6802201584485077
+    },
+    "avg_knn": {
+      "val_auc": 0.9709961502820603,
+      "val_ap": 0.7959339250845103,
+      "test_auc": 0.9441986569380718,
+      "test_ap": 0.6482679424158038
+    },
+    "lof": {
+      "val_auc": 0.9603161587995743,
+      "val_ap": 0.7566564624887414,
+      "test_auc": 0.9292822414704929,
+      "test_ap": 0.5924955983099103
+    },
+    "ocsvm": {
+      "val_auc": 0.9413640031437455,
+      "val_ap": 0.6729352049502042,
+      "test_auc": 0.8871029734856443,
+      "test_ap": 0.55454858602728
+    },
+    "iforest": {
+      "val_auc": 0.9501306514615177,
+      "val_ap": 0.6880932085032899,
+      "test_auc": 0.9238948219097193,
+      "test_ap": 0.576999964360993
+    }
+  },
+  "comparison": [
+    {
+      "reference": "warm_msvdd",
+      "metric": "test_auc",
+      "dataset_mean_diff": 0.00328885400313972,
+      "dataset_bootstrap_ci": [
+        0.0,
+        0.008492935635792783
+      ],
+      "sign_flip_p": 0.5,
+      "wins": 2,
+      "ties": 6,
+      "losses": 0,
+      "source_differences": {
+        "iris": 0.0,
+        "wine": 0.005494505494505508,
+        "seeds": 0.02081632653061225,
+        "glass": 0.0,
+        "heart": 0.0,
+        "ionosphere": 0.0,
+        "BCWO": 0.0,
+        "segment": 0.0
+      },
+      "holm_p": 1.0
+    },
+    {
+      "reference": "warm_msvdd",
+      "metric": "test_ap",
+      "dataset_mean_diff": 0.0023160716586367036,
+      "dataset_bootstrap_ci": [
+        0.0,
+        0.005487054048328377
+      ],
+      "sign_flip_p": 0.5,
+      "wins": 2,
+      "ties": 6,
+      "losses": 0,
+      "source_differences": {
+        "iris": 0.0,
+        "wine": 0.005844643710326935,
+        "seeds": 0.012683929558766693,
+        "glass": 0.0,
+        "heart": 0.0,
+        "ionosphere": 0.0,
+        "BCWO": 0.0,
+        "segment": 0.0
+      },
+      "holm_p": 1.0
+    },
+    {
+      "reference": "refined_msvdd",
+      "metric": "test_auc",
+      "dataset_mean_diff": 0.0012179606919988542,
+      "dataset_bootstrap_ci": [
+        -0.002917165614621346,
+        0.005408608268002322
+      ],
+      "sign_flip_p": 0.59375,
+      "wins": 5,
+      "ties": 1,
+      "losses": 2,
+      "source_differences": {
+        "iris": -0.0036666666666666735,
+        "wine": 0.001025641025641022,
+        "seeds": 0.0014285714285714236,
+        "glass": 0.01265243902439025,
+        "heart": -0.009499999999999963,
+        "ionosphere": 0.003258246178600199,
+        "BCWO": 0.004545454545454575,
+        "segment": 0.0
+      },
+      "holm_p": 1.0
+    },
+    {
+      "reference": "refined_msvdd",
+      "metric": "test_ap",
+      "dataset_mean_diff": 0.007774363114926336,
+      "dataset_bootstrap_ci": [
+        -0.009541705194553081,
+        0.028538775620157705
+      ],
+      "sign_flip_p": 0.515625,
+      "wins": 4,
+      "ties": 1,
+      "losses": 3,
+      "source_differences": {
+        "iris": -0.005879699043960507,
+        "wine": 0.0008776844070961881,
+        "seeds": -0.028564393615627008,
+        "glass": 0.03746597152847153,
+        "heart": 0.0019794284709640413,
+        "ionosphere": -0.008529976283183272,
+        "BCWO": 0.06484588945564972,
+        "segment": 0.0
+      },
+      "holm_p": 1.0
+    },
+    {
+      "reference": "knn",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.07304292867015935,
+      "dataset_bootstrap_ci": [
+        -0.11444037328513314,
+        -0.032493257607197505
+      ],
+      "sign_flip_p": 0.015625,
+      "wins": 1,
+      "ties": 0,
+      "losses": 7,
+      "source_differences": {
+        "iris": -0.03983333333333333,
+        "wine": -0.1575091575091575,
+        "seeds": -0.13158163265306122,
+        "glass": -0.017225609756097538,
+        "heart": -0.11216666666666666,
+        "ionosphere": 0.0033789219629927645,
+        "BCWO": -0.013022113022113002,
+        "segment": -0.11638383838383837
+      },
+      "holm_p": 0.1875
+    },
+    {
+      "reference": "knn",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.1609690149328732,
+      "dataset_bootstrap_ci": [
+        -0.2535084151734132,
+        -0.07770648364708661
+      ],
+      "sign_flip_p": 0.015625,
+      "wins": 1,
+      "ties": 0,
+      "losses": 7,
+      "source_differences": {
+        "iris": -0.13544810170611316,
+        "wine": -0.24725409243624585,
+        "seeds": -0.2644339703986818,
+        "glass": -0.03738390547504326,
+        "heart": -0.09088938579453011,
+        "ionosphere": 0.01469181227287596,
+        "BCWO": -0.11417036429881189,
+        "segment": -0.41286411162643527
+      },
+      "holm_p": 0.1875
+    },
+    {
+      "reference": "avg_knn",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.0712337182931082,
+      "dataset_bootstrap_ci": [
+        -0.11239995892224082,
+        -0.03263834220208724
+      ],
+      "sign_flip_p": 0.0078125,
+      "wins": 0,
+      "ties": 0,
+      "losses": 8,
+      "source_differences": {
+        "iris": -0.041666666666666706,
+        "wine": -0.15765567765567762,
+        "seeds": -0.13765306122448978,
+        "glass": -0.011585365853658514,
+        "heart": -0.10233333333333332,
+        "ionosphere": -0.0015821936175918095,
+        "BCWO": -0.012387387387387372,
+        "segment": -0.10500606060606059
+      },
+      "holm_p": 0.109375
+    },
+    {
+      "reference": "avg_knn",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.12901679890016937,
+      "dataset_bootstrap_ci": [
+        -0.18444687152749079,
+        -0.07408788753153742
+      ],
+      "sign_flip_p": 0.0078125,
+      "wins": 0,
+      "ties": 0,
+      "losses": 8,
+      "source_differences": {
+        "iris": -0.15062994563795706,
+        "wine": -0.22613799722118041,
+        "seeds": -0.18611982119364937,
+        "glass": -0.014031569494030793,
+        "heart": -0.07833249622339375,
+        "ionosphere": -0.030112309114120595,
+        "BCWO": -0.1085815849305917,
+        "segment": -0.23818866738643124
+      },
+      "holm_p": 0.109375
+    },
+    {
+      "reference": "lof",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.05631730282552931,
+      "dataset_bootstrap_ci": [
+        -0.10888713080921213,
+        -0.009761755498649336
+      ],
+      "sign_flip_p": 0.078125,
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "source_differences": {
+        "iris": -0.018500000000000027,
+        "wine": -0.1582417582417582,
+        "seeds": -0.16530612244897958,
+        "glass": -0.03246951219512193,
+        "heart": -0.09233333333333331,
+        "ionosphere": 0.043376240278895174,
+        "BCWO": 0.006265356265356292,
+        "segment": -0.03332929292929292
+      },
+      "holm_p": 0.78125
+    },
+    {
+      "reference": "lof",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.07324445479427588,
+      "dataset_bootstrap_ci": [
+        -0.2155818019265601,
+        0.06773072619916722
+      ],
+      "sign_flip_p": 0.359375,
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "source_differences": {
+        "iris": -0.04931995888686824,
+        "wine": -0.28143467736431166,
+        "seeds": -0.3653619490330801,
+        "glass": -0.24693589493911708,
+        "heart": -0.03469157988009213,
+        "ionosphere": 0.25043761248428575,
+        "BCWO": 0.1927495609000878,
+        "segment": -0.05139875163511139
+      },
+      "holm_p": 1.0
+    },
+    {
+      "reference": "ocsvm",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.014138034840680633,
+      "dataset_bootstrap_ci": [
+        -0.05460002979177085,
+        0.0269294706376588
+      ],
+      "sign_flip_p": 0.5234375,
+      "wins": 3,
+      "ties": 0,
+      "losses": 5,
+      "source_differences": {
+        "iris": 0.06549999999999999,
+        "wine": -0.07956043956043954,
+        "seeds": -0.07025510204081632,
+        "glass": 0.05746951219512199,
+        "heart": -0.018499999999999968,
+        "ionosphere": 0.037194958433896495,
+        "BCWO": -0.007248157248157227,
+        "segment": -0.09770505050505049
+      },
+      "holm_p": 1.0
+    },
+    {
+      "reference": "ocsvm",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.03529744251164548,
+      "dataset_bootstrap_ci": [
+        -0.10564912916424532,
+        0.030865021371701686
+      ],
+      "sign_flip_p": 0.3828125,
+      "wins": 3,
+      "ties": 0,
+      "losses": 5,
+      "source_differences": {
+        "iris": 0.12575768753749705,
+        "wine": -0.07842889976037647,
+        "seeds": -0.09911112736234169,
+        "glass": 0.046499043875338056,
+        "heart": -0.02287032055056865,
+        "ionosphere": 0.026545702043892984,
+        "BCWO": -0.06001534175990547,
+        "segment": -0.22075628411669967
+      },
+      "holm_p": 1.0
+    },
+    {
+      "reference": "iforest",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.05092988326475575,
+      "dataset_bootstrap_ci": [
+        -0.1114563879170785,
+        0.010066314807703168
+      ],
+      "sign_flip_p": 0.1875,
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "source_differences": {
+        "iris": 0.07499999999999998,
+        "wine": -0.19252747252747252,
+        "seeds": -0.10132653061224488,
+        "glass": -0.01219512195121949,
+        "heart": -0.13766666666666666,
+        "ionosphere": 0.07758112094395281,
+        "BCWO": -0.012223587223587174,
+        "segment": -0.10408080808080807
+      },
+      "holm_p": 1.0
+    },
+    {
+      "reference": "iforest",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.05774882084535847,
+      "dataset_bootstrap_ci": [
+        -0.19619335038888955,
+        0.09485644443097882
+      ],
+      "sign_flip_p": 0.4921875,
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "source_differences": {
+        "iris": 0.32368988904171014,
+        "wine": -0.3660149140310145,
+        "seeds": -0.12267143593723584,
+        "glass": -0.05272469349965481,
+        "heart": -0.18880188537220963,
+        "ionosphere": 0.22875571331785277,
+        "BCWO": -0.10315779300925527,
+        "segment": -0.18106544727306068
+      },
+      "holm_p": 1.0
+    }
+  ],
+  "refined_gap_mean": 0.06484186145348761,
+  "refined_strict": 37,
+  "refined_lower_training_upper": 38
+}

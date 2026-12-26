@@ -1,0 +1,3 @@
+Exact full original first case: author_source/RDB/Data_iris/data_train_47_0.05_1.npy n= 47 Gurobi (14, 0, 0)
+Restricted license - for non-production use only - expires 2028-11-29
+GurobiError 10010 Model too large for size-limited license; visit https://gurobi.com/unrestricted for more information

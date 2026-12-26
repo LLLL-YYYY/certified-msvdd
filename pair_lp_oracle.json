@@ -1,0 +1,1465 @@
+{
+  "bound_checks": 126,
+  "partition_cases": 4617,
+  "contradictions": 0,
+  "details": [
+    {
+      "trial": 0,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.34499973544905055,
+      "exact_pair": "7/20",
+      "true_soft": "1673/3744"
+    },
+    {
+      "trial": 0,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.3499999959021806,
+      "exact_pair": "7/20",
+      "true_soft": "1673/3744"
+    },
+    {
+      "trial": 0,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.31901038438081736,
+      "exact_pair": "245/768",
+      "true_soft": "209/576"
+    },
+    {
+      "trial": 0,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.3190104160457849,
+      "exact_pair": "245/768",
+      "true_soft": "209/576"
+    },
+    {
+      "trial": 0,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.4131943921868943,
+      "exact_pair": "31/72",
+      "true_soft": "31/72"
+    },
+    {
+      "trial": 0,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.4305555531755089,
+      "exact_pair": "31/72",
+      "true_soft": "31/72"
+    },
+    {
+      "trial": 1,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.3999993266448891,
+      "exact_pair": "2/5",
+      "true_soft": "221/400"
+    },
+    {
+      "trial": 1,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.39999999571590544,
+      "exact_pair": "2/5",
+      "true_soft": "221/400"
+    },
+    {
+      "trial": 1,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.3593748225543045,
+      "exact_pair": "23/64",
+      "true_soft": "7/16"
+    },
+    {
+      "trial": 1,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.3593749999999875,
+      "exact_pair": "23/64",
+      "true_soft": "7/16"
+    },
+    {
+      "trial": 1,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.33333325619596804,
+      "exact_pair": "1/3",
+      "true_soft": "13/32"
+    },
+    {
+      "trial": 1,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.3333333268140634,
+      "exact_pair": "1/3",
+      "true_soft": "13/32"
+    },
+    {
+      "trial": 1,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.4924766071295971,
+      "exact_pair": "299/576",
+      "true_soft": "35/64"
+    },
+    {
+      "trial": 1,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.519097221083939,
+      "exact_pair": "299/576",
+      "true_soft": "35/64"
+    },
+    {
+      "trial": 2,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.6649997893293306,
+      "exact_pair": "133/200",
+      "true_soft": "61/64"
+    },
+    {
+      "trial": 2,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.6649999963119625,
+      "exact_pair": "133/200",
+      "true_soft": "61/64"
+    },
+    {
+      "trial": 2,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.695312499999999,
+      "exact_pair": "89/128",
+      "true_soft": "29/32"
+    },
+    {
+      "trial": 2,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.6953124999999999,
+      "exact_pair": "89/128",
+      "true_soft": "29/32"
+    },
+    {
+      "trial": 2,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.3055555388952235,
+      "exact_pair": "11/36",
+      "true_soft": "353/1024"
+    },
+    {
+      "trial": 2,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.30555555224418635,
+      "exact_pair": "11/36",
+      "true_soft": "353/1024"
+    },
+    {
+      "trial": 3,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.5387490396574072,
+      "exact_pair": "23/40",
+      "true_soft": "10481/14400"
+    },
+    {
+      "trial": 3,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.5749999973922878,
+      "exact_pair": "23/40",
+      "true_soft": "10481/14400"
+    },
+    {
+      "trial": 3,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.34635393650806096,
+      "exact_pair": "71/192",
+      "true_soft": "407/960"
+    },
+    {
+      "trial": 3,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.36979166604578223,
+      "exact_pair": "71/192",
+      "true_soft": "407/960"
+    },
+    {
+      "trial": 3,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.40972199241763446,
+      "exact_pair": "13/24",
+      "true_soft": "13/24"
+    },
+    {
+      "trial": 3,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.5416666632518171,
+      "exact_pair": "13/24",
+      "true_soft": "13/24"
+    },
+    {
+      "trial": 3,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.46006910266886875,
+      "exact_pair": "23/36",
+      "true_soft": "23/36"
+    },
+    {
+      "trial": 3,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.6388888861984013,
+      "exact_pair": "23/36",
+      "true_soft": "23/36"
+    },
+    {
+      "trial": 4,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.3587497862138002,
+      "exact_pair": "3/8",
+      "true_soft": "17/32"
+    },
+    {
+      "trial": 4,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.37499999627470965,
+      "exact_pair": "3/8",
+      "true_soft": "17/32"
+    },
+    {
+      "trial": 4,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.3359374984034433,
+      "exact_pair": "11/32",
+      "true_soft": "15/32"
+    },
+    {
+      "trial": 4,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.34374999999999994,
+      "exact_pair": "11/32",
+      "true_soft": "15/32"
+    },
+    {
+      "trial": 4,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.2777777440736386,
+      "exact_pair": "5/18",
+      "true_soft": "93/256"
+    },
+    {
+      "trial": 4,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.27777777519077057,
+      "exact_pair": "5/18",
+      "true_soft": "93/256"
+    },
+    {
+      "trial": 5,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.4999994570575658,
+      "exact_pair": "1/2",
+      "true_soft": "7585/10816"
+    },
+    {
+      "trial": 5,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.4999999981373388,
+      "exact_pair": "1/2",
+      "true_soft": "7585/10816"
+    },
+    {
+      "trial": 5,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.36132810039755275,
+      "exact_pair": "47/128",
+      "true_soft": "17/32"
+    },
+    {
+      "trial": 5,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.3671874999999866,
+      "exact_pair": "47/128",
+      "true_soft": "17/32"
+    },
+    {
+      "trial": 5,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.2499999515712261,
+      "exact_pair": "1/4",
+      "true_soft": "5/16"
+    },
+    {
+      "trial": 5,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.24999999720602248,
+      "exact_pair": "1/4",
+      "true_soft": "5/16"
+    },
+    {
+      "trial": 5,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.329860997153446,
+      "exact_pair": "95/288",
+      "true_soft": "3/8"
+    },
+    {
+      "trial": 5,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.3298611091449856,
+      "exact_pair": "95/288",
+      "true_soft": "3/8"
+    },
+    {
+      "trial": 6,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.43749975461019014,
+      "exact_pair": "23/50",
+      "true_soft": "8513/16704"
+    },
+    {
+      "trial": 6,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.45999999623745674,
+      "exact_pair": "23/50",
+      "true_soft": "8513/16704"
+    },
+    {
+      "trial": 6,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.3841145823244005,
+      "exact_pair": "337/768",
+      "true_soft": "49/96"
+    },
+    {
+      "trial": 6,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.4388020830228924,
+      "exact_pair": "337/768",
+      "true_soft": "49/96"
+    },
+    {
+      "trial": 6,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.3090277240159586,
+      "exact_pair": "1/3",
+      "true_soft": "1/3"
+    },
+    {
+      "trial": 6,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.33333333116024727,
+      "exact_pair": "1/3",
+      "true_soft": "1/3"
+    },
+    {
+      "trial": 7,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.1549995761134557,
+      "exact_pair": "31/200",
+      "true_soft": "17/64"
+    },
+    {
+      "trial": 7,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.15499999467283485,
+      "exact_pair": "31/200",
+      "true_soft": "17/64"
+    },
+    {
+      "trial": 7,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.45442702753158665,
+      "exact_pair": "139/256",
+      "true_soft": "21/32"
+    },
+    {
+      "trial": 7,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.5429687499999972,
+      "exact_pair": "139/256",
+      "true_soft": "21/32"
+    },
+    {
+      "trial": 7,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.5138887601228451,
+      "exact_pair": "49/72",
+      "true_soft": "25/32"
+    },
+    {
+      "trial": 7,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.6805555531755089,
+      "exact_pair": "49/72",
+      "true_soft": "25/32"
+    },
+    {
+      "trial": 7,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.8457754040673285,
+      "exact_pair": "221/192",
+      "true_soft": "37/32"
+    },
+    {
+      "trial": 7,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "full",
+      "lb": 1.1493055545724926,
+      "exact_pair": "221/192",
+      "true_soft": "37/32"
+    },
+    {
+      "trial": 8,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.7649997349423686,
+      "exact_pair": "153/200",
+      "true_soft": "89/64"
+    },
+    {
+      "trial": 8,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.7649999959394335,
+      "exact_pair": "153/200",
+      "true_soft": "89/64"
+    },
+    {
+      "trial": 8,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.4921874999999973,
+      "exact_pair": "63/128",
+      "true_soft": "585/1024"
+    },
+    {
+      "trial": 8,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.49218749999999994,
+      "exact_pair": "63/128",
+      "true_soft": "585/1024"
+    },
+    {
+      "trial": 8,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.65277775940363,
+      "exact_pair": "47/72",
+      "true_soft": "457/576"
+    },
+    {
+      "trial": 8,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.6527777751907705,
+      "exact_pair": "47/72",
+      "true_soft": "457/576"
+    },
+    {
+      "trial": 9,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.24499946091323463,
+      "exact_pair": "49/200",
+      "true_soft": "25/72"
+    },
+    {
+      "trial": 9,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.24499999545513515,
+      "exact_pair": "49/200",
+      "true_soft": "25/72"
+    },
+    {
+      "trial": 9,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.14583331864979862,
+      "exact_pair": "7/48",
+      "true_soft": "5/32"
+    },
+    {
+      "trial": 9,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.1458333330228809,
+      "exact_pair": "7/48",
+      "true_soft": "5/32"
+    },
+    {
+      "trial": 9,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.2256943199550747,
+      "exact_pair": "11/36",
+      "true_soft": "11/36"
+    },
+    {
+      "trial": 9,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.26851851617296324,
+      "exact_pair": "11/36",
+      "true_soft": "11/36"
+    },
+    {
+      "trial": 9,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.21874982551722152,
+      "exact_pair": "37/144",
+      "true_soft": "37/144"
+    },
+    {
+      "trial": 9,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.2569444421678701,
+      "exact_pair": "37/144",
+      "true_soft": "37/144"
+    },
+    {
+      "trial": 10,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.7899996944810218,
+      "exact_pair": "4/5",
+      "true_soft": "113/64"
+    },
+    {
+      "trial": 10,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.7999999960884451,
+      "exact_pair": "4/5",
+      "true_soft": "113/64"
+    },
+    {
+      "trial": 10,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.7812499999999981,
+      "exact_pair": "51/64",
+      "true_soft": "503/576"
+    },
+    {
+      "trial": 10,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.7968749999999963,
+      "exact_pair": "51/64",
+      "true_soft": "503/576"
+    },
+    {
+      "trial": 10,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.8333332731050546,
+      "exact_pair": "5/6",
+      "true_soft": "21307/23104"
+    },
+    {
+      "trial": 10,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.8333333302289246,
+      "exact_pair": "5/6",
+      "true_soft": "21307/23104"
+    },
+    {
+      "trial": 11,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.2549995288607611,
+      "exact_pair": "53/200",
+      "true_soft": "25/64"
+    },
+    {
+      "trial": 11,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.2649999968707561,
+      "exact_pair": "53/200",
+      "true_soft": "25/64"
+    },
+    {
+      "trial": 11,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.24609374022111116,
+      "exact_pair": "63/256",
+      "true_soft": "13/32"
+    },
+    {
+      "trial": 11,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.2460937499999902,
+      "exact_pair": "63/256",
+      "true_soft": "13/32"
+    },
+    {
+      "trial": 11,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.31944440225897436,
+      "exact_pair": "23/72",
+      "true_soft": "13/32"
+    },
+    {
+      "trial": 11,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.3194444421678639,
+      "exact_pair": "23/72",
+      "true_soft": "13/32"
+    },
+    {
+      "trial": 11,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.3576388580000209,
+      "exact_pair": "103/288",
+      "true_soft": "3/8"
+    },
+    {
+      "trial": 11,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.35763888712972397,
+      "exact_pair": "103/288",
+      "true_soft": "3/8"
+    },
+    {
+      "trial": 12,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.3849995519488231,
+      "exact_pair": "77/200",
+      "true_soft": "11/18"
+    },
+    {
+      "trial": 12,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.3849999969825148,
+      "exact_pair": "77/200",
+      "true_soft": "11/18"
+    },
+    {
+      "trial": 12,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.4283854160457849,
+      "exact_pair": "329/768",
+      "true_soft": "133/288"
+    },
+    {
+      "trial": 12,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.4283854160457849,
+      "exact_pair": "329/768",
+      "true_soft": "133/288"
+    },
+    {
+      "trial": 12,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.583333275205664,
+      "exact_pair": "7/12",
+      "true_soft": "7/12"
+    },
+    {
+      "trial": 12,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.5833333311602472,
+      "exact_pair": "7/12",
+      "true_soft": "7/12"
+    },
+    {
+      "trial": 13,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.41999948882147725,
+      "exact_pair": "21/50",
+      "true_soft": "25/32"
+    },
+    {
+      "trial": 13,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.419999997131514,
+      "exact_pair": "21/50",
+      "true_soft": "25/32"
+    },
+    {
+      "trial": 13,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.16796871742476235,
+      "exact_pair": "43/256",
+      "true_soft": "9/32"
+    },
+    {
+      "trial": 13,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.16796874999999375,
+      "exact_pair": "43/256",
+      "true_soft": "9/32"
+    },
+    {
+      "trial": 13,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.5062494008046253,
+      "exact_pair": "25/36",
+      "true_soft": "27/32"
+    },
+    {
+      "trial": 13,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.5972222182899712,
+      "exact_pair": "25/36",
+      "true_soft": "27/32"
+    },
+    {
+      "trial": 13,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.2743055152766844,
+      "exact_pair": "79/288",
+      "true_soft": "9/32"
+    },
+    {
+      "trial": 13,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.2743055531755089,
+      "exact_pair": "79/288",
+      "true_soft": "9/32"
+    },
+    {
+      "trial": 14,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.7149999970570206,
+      "exact_pair": "143/200",
+      "true_soft": "5525/5184"
+    },
+    {
+      "trial": 14,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.7149999970570206,
+      "exact_pair": "143/200",
+      "true_soft": "5525/5184"
+    },
+    {
+      "trial": 14,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.5117187499999999,
+      "exact_pair": "131/256",
+      "true_soft": "37/64"
+    },
+    {
+      "trial": 14,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.5117187499999999,
+      "exact_pair": "131/256",
+      "true_soft": "37/64"
+    },
+    {
+      "trial": 14,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.583333332091568,
+      "exact_pair": "7/12",
+      "true_soft": "39/64"
+    },
+    {
+      "trial": 14,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.5833333320915698,
+      "exact_pair": "7/12",
+      "true_soft": "39/64"
+    },
+    {
+      "trial": 15,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.40999917966054594,
+      "exact_pair": "41/100",
+      "true_soft": "305/576"
+    },
+    {
+      "trial": 15,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.4099999973550323,
+      "exact_pair": "41/100",
+      "true_soft": "305/576"
+    },
+    {
+      "trial": 15,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.31901039997283126,
+      "exact_pair": "245/768",
+      "true_soft": "1/3"
+    },
+    {
+      "trial": 15,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.31901041604577424,
+      "exact_pair": "245/768",
+      "true_soft": "1/3"
+    },
+    {
+      "trial": 15,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.44097201234061506,
+      "exact_pair": "43/72",
+      "true_soft": "43/72"
+    },
+    {
+      "trial": 15,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.5324074042340062,
+      "exact_pair": "43/72",
+      "true_soft": "43/72"
+    },
+    {
+      "trial": 15,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.39236083084459045,
+      "exact_pair": "145/288",
+      "true_soft": "145/288"
+    },
+    {
+      "trial": 15,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.5034722201526146,
+      "exact_pair": "145/288",
+      "true_soft": "145/288"
+    },
+    {
+      "trial": 16,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.6062496158915137,
+      "exact_pair": "61/100",
+      "true_soft": "65/64"
+    },
+    {
+      "trial": 16,
+      "sizes": [
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.6099999975413083,
+      "exact_pair": "61/100",
+      "true_soft": "65/64"
+    },
+    {
+      "trial": 16,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.5839843749999963,
+      "exact_pair": "151/256",
+      "true_soft": "2717/4096"
+    },
+    {
+      "trial": 16,
+      "sizes": [
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.5898437499999999,
+      "exact_pair": "151/256",
+      "true_soft": "2717/4096"
+    },
+    {
+      "trial": 16,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.4722221624774789,
+      "exact_pair": "17/36",
+      "true_soft": "19/32"
+    },
+    {
+      "trial": 16,
+      "sizes": [
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.47222221922129387,
+      "exact_pair": "17/36",
+      "true_soft": "19/32"
+    },
+    {
+      "trial": 17,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "sparse",
+      "lb": 0.4656242027099146,
+      "exact_pair": "49/100",
+      "true_soft": "1325/1568"
+    },
+    {
+      "trial": 17,
+      "sizes": [
+        1,
+        1,
+        5
+      ],
+      "kind": "full",
+      "lb": 0.4899999964982164,
+      "exact_pair": "49/100",
+      "true_soft": "1325/1568"
+    },
+    {
+      "trial": 17,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "sparse",
+      "lb": 0.2148437085561463,
+      "exact_pair": "55/256",
+      "true_soft": "139/576"
+    },
+    {
+      "trial": 17,
+      "sizes": [
+        1,
+        2,
+        4
+      ],
+      "kind": "full",
+      "lb": 0.2148437499999911,
+      "exact_pair": "55/256",
+      "true_soft": "139/576"
+    },
+    {
+      "trial": 17,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.34722217172384257,
+      "exact_pair": "25/72",
+      "true_soft": "27/64"
+    },
+    {
+      "trial": 17,
+      "sizes": [
+        1,
+        3,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.34722221549599025,
+      "exact_pair": "25/72",
+      "true_soft": "27/64"
+    },
+    {
+      "trial": 17,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "sparse",
+      "lb": 0.40798608524104013,
+      "exact_pair": "235/576",
+      "true_soft": "7/16"
+    },
+    {
+      "trial": 17,
+      "sizes": [
+        2,
+        2,
+        3
+      ],
+      "kind": "full",
+      "lb": 0.4079861100763073,
+      "exact_pair": "235/576",
+      "true_soft": "7/16"
+    }
+  ]
+}

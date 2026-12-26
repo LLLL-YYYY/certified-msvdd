@@ -1,0 +1,13 @@
+case 0 checks 2187
+case 1 checks 4374
+case 2 checks 6561
+case 3 checks 8748
+case 4 checks 10935
+case 5 checks 13122
+case 6 checks 15309
+case 7 checks 17496
+case 8 checks 19683
+case 9 checks 21870
+case 10 checks 24057
+case 11 checks 26244
+{'checks': 26244, 'strict_vs_independent': 19593, 'contradictions': 0}

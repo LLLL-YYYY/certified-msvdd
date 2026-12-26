@@ -1,0 +1,256 @@
+{
+  "rows": 144,
+  "configurations": 16,
+  "repetitions": 3,
+  "candidate_computational_closure": 48,
+  "candidate_relative_closure": 27,
+  "interval_discrepancies_above_1e6": [],
+  "direct": {
+    "numerical_optima": 48,
+    "median_speed_ratio": 2.3555237019637962,
+    "candidate_faster_configs": 16,
+    "min_ratio": 1.1012568798914584,
+    "max_ratio": 5.902105808342113,
+    "mean_candidate_median_seconds": 0.22609828118753228,
+    "mean_reference_median_seconds": 0.602758816125025,
+    "max_abs_objective_diff": 1.090051881313947e-06,
+    "configurations": [
+      {
+        "dataset": "iris",
+        "C": 0.2,
+        "candidate_median_seconds": 0.05366350900010275,
+        "reference_median_seconds": 0.2941236970001455,
+        "ratio": 5.480888269896446
+      },
+      {
+        "dataset": "iris",
+        "C": 0.4,
+        "candidate_median_seconds": 0.20430337200002668,
+        "reference_median_seconds": 0.22499049400005333,
+        "ratio": 1.1012568798914584
+      },
+      {
+        "dataset": "wine",
+        "C": 0.2,
+        "candidate_median_seconds": 0.5124462329999915,
+        "reference_median_seconds": 1.549786188999974,
+        "ratio": 3.0242903336943834
+      },
+      {
+        "dataset": "wine",
+        "C": 0.4,
+        "candidate_median_seconds": 0.16643641899997874,
+        "reference_median_seconds": 0.5477571110000099,
+        "ratio": 3.291089259737557
+      },
+      {
+        "dataset": "seeds",
+        "C": 0.2,
+        "candidate_median_seconds": 0.2717383430000382,
+        "reference_median_seconds": 0.8303815170000917,
+        "ratio": 3.055812837572116
+      },
+      {
+        "dataset": "seeds",
+        "C": 0.4,
+        "candidate_median_seconds": 0.20917547100009415,
+        "reference_median_seconds": 0.32958240400000705,
+        "ratio": 1.5756264461804832
+      },
+      {
+        "dataset": "glass",
+        "C": 0.2,
+        "candidate_median_seconds": 0.1625932560000365,
+        "reference_median_seconds": 0.2853047600000309,
+        "ratio": 1.754714598986608
+      },
+      {
+        "dataset": "glass",
+        "C": 0.4,
+        "candidate_median_seconds": 0.13559279999992668,
+        "reference_median_seconds": 0.24097038099989732,
+        "ratio": 1.7771620690776178
+      },
+      {
+        "dataset": "heart",
+        "C": 0.2,
+        "candidate_median_seconds": 0.267247397999995,
+        "reference_median_seconds": 1.5773224200000868,
+        "ratio": 5.902105808342113
+      },
+      {
+        "dataset": "heart",
+        "C": 0.4,
+        "candidate_median_seconds": 0.13393567100001746,
+        "reference_median_seconds": 0.5393123449999848,
+        "ratio": 4.026652055970321
+      },
+      {
+        "dataset": "ionosphere",
+        "C": 0.2,
+        "candidate_median_seconds": 0.17425382999999783,
+        "reference_median_seconds": 0.3457392320000281,
+        "ratio": 1.9841126705796504
+      },
+      {
+        "dataset": "ionosphere",
+        "C": 0.4,
+        "candidate_median_seconds": 0.18284335800001372,
+        "reference_median_seconds": 0.24030361100005848,
+        "ratio": 1.3142594493371778
+      },
+      {
+        "dataset": "BCWO",
+        "C": 0.2,
+        "candidate_median_seconds": 0.3071659180001234,
+        "reference_median_seconds": 0.4581630129999894,
+        "ratio": 1.4915815399799837
+      },
+      {
+        "dataset": "BCWO",
+        "C": 0.4,
+        "candidate_median_seconds": 0.18200396600002477,
+        "reference_median_seconds": 0.31752473200003806,
+        "ratio": 1.744603367599115
+      },
+      {
+        "dataset": "segment",
+        "C": 0.2,
+        "candidate_median_seconds": 0.5069765690001304,
+        "reference_median_seconds": 1.3824920150000253,
+        "ratio": 2.726934733347942
+      },
+      {
+        "dataset": "segment",
+        "C": 0.4,
+        "candidate_median_seconds": 0.14719638600001872,
+        "reference_median_seconds": 0.4803871369999797,
+        "ratio": 3.2635796982129617
+      }
+    ]
+  },
+  "shared": {
+    "numerical_optima": 48,
+    "median_speed_ratio": 2.4107835572268552,
+    "candidate_faster_configs": 16,
+    "min_ratio": 1.0038128180132526,
+    "max_ratio": 5.706303439819707,
+    "mean_candidate_median_seconds": 0.22609828118753228,
+    "mean_reference_median_seconds": 0.5829900324375359,
+    "max_abs_objective_diff": 1.091367871186577e-06,
+    "configurations": [
+      {
+        "dataset": "iris",
+        "C": 0.2,
+        "candidate_median_seconds": 0.05366350900010275,
+        "reference_median_seconds": 0.3062202660000821,
+        "ratio": 5.706303439819707
+      },
+      {
+        "dataset": "iris",
+        "C": 0.4,
+        "candidate_median_seconds": 0.20430337200002668,
+        "reference_median_seconds": 0.21531449300016448,
+        "ratio": 1.0538959337398326
+      },
+      {
+        "dataset": "wine",
+        "C": 0.2,
+        "candidate_median_seconds": 0.5124462329999915,
+        "reference_median_seconds": 1.3395969529999547,
+        "ratio": 2.6141219638938726
+      },
+      {
+        "dataset": "wine",
+        "C": 0.4,
+        "candidate_median_seconds": 0.16643641899997874,
+        "reference_median_seconds": 0.28984777400000894,
+        "ratio": 1.7414924914963832
+      },
+      {
+        "dataset": "seeds",
+        "C": 0.2,
+        "candidate_median_seconds": 0.2717383430000382,
+        "reference_median_seconds": 0.9305736850001267,
+        "ratio": 3.4245210842402023
+      },
+      {
+        "dataset": "seeds",
+        "C": 0.4,
+        "candidate_median_seconds": 0.20917547100009415,
+        "reference_median_seconds": 0.36755666300007306,
+        "ratio": 1.7571690468425316
+      },
+      {
+        "dataset": "glass",
+        "C": 0.2,
+        "candidate_median_seconds": 0.1625932560000365,
+        "reference_median_seconds": 0.7078427149999698,
+        "ratio": 4.353456794049385
+      },
+      {
+        "dataset": "glass",
+        "C": 0.4,
+        "candidate_median_seconds": 0.13559279999992668,
+        "reference_median_seconds": 0.25777465299995583,
+        "ratio": 1.901093959266976
+      },
+      {
+        "dataset": "heart",
+        "C": 0.2,
+        "candidate_median_seconds": 0.267247397999995,
+        "reference_median_seconds": 1.2265199160000293,
+        "ratio": 4.589455033721422
+      },
+      {
+        "dataset": "heart",
+        "C": 0.4,
+        "candidate_median_seconds": 0.13393567100001746,
+        "reference_median_seconds": 0.5351090980000208,
+        "ratio": 3.995269475298713
+      },
+      {
+        "dataset": "ionosphere",
+        "C": 0.2,
+        "candidate_median_seconds": 0.17425382999999783,
+        "reference_median_seconds": 0.3846557719999737,
+        "ratio": 2.2074451505598383
+      },
+      {
+        "dataset": "ionosphere",
+        "C": 0.4,
+        "candidate_median_seconds": 0.18284335800001372,
+        "reference_median_seconds": 0.21788144300001022,
+        "ratio": 1.191628973473534
+      },
+      {
+        "dataset": "BCWO",
+        "C": 0.2,
+        "candidate_median_seconds": 0.3071659180001234,
+        "reference_median_seconds": 0.46195428800001537,
+        "ratio": 1.5039242993092412
+      },
+      {
+        "dataset": "BCWO",
+        "C": 0.4,
+        "candidate_median_seconds": 0.18200396600002477,
+        "reference_median_seconds": 0.18269791400007307,
+        "ratio": 1.0038128180132526
+      },
+      {
+        "dataset": "segment",
+        "C": 0.2,
+        "candidate_median_seconds": 0.5069765690001304,
+        "reference_median_seconds": 1.4740384810000933,
+        "ratio": 2.907508100240652
+      },
+      {
+        "dataset": "segment",
+        "C": 0.4,
+        "candidate_median_seconds": 0.14719638600001872,
+        "reference_median_seconds": 0.4302564050000228,
+        "ratio": 2.9230092986112317
+      }
+    ]
+  }
+}

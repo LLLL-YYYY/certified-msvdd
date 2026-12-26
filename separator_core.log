@@ -1,0 +1,6 @@
+iris cardinal_core_table interval_complete 6.836669437570101e-07 8.689106978999916
+iris separator_core interval_complete 6.836669437570101e-07 10.675105227999893
+BCWO cardinal_core_table timelimit 0.1112485519900552 24.001244296999857
+BCWO separator_core timelimit 0.14183328802573916 24.001380957000038
+segment cardinal_core_table timelimit 0.28651982239543045 24.00270307100027
+segment separator_core timelimit 0.2866269820326447 24.00278241299975

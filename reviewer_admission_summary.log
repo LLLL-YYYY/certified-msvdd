@@ -1,0 +1,291 @@
+{
+  "n_splits": 80,
+  "n_sources": 8,
+  "metrics": {
+    "raw_msvdd": {
+      "val_auc": 0.8006831285582633,
+      "val_ap": 0.5452281934264784,
+      "test_auc": 0.7926018768251157,
+      "test_ap": 0.49113222798895695
+    },
+    "marginal_admission": {
+      "val_auc": 0.7807640656334875,
+      "val_ap": 0.5247065951684513,
+      "test_auc": 0.7570817283706315,
+      "test_ap": 0.4581757971550526
+    },
+    "admission_lex": {
+      "val_auc": 0.8002603720363688,
+      "val_ap": 0.5420178021765718,
+      "test_auc": 0.7920301913503367,
+      "test_ap": 0.4842782808448143
+    },
+    "validation_choice": {
+      "val_auc": 0.8096755758917032,
+      "val_ap": 0.5462773623980148,
+      "test_auc": 0.7915198340864045,
+      "test_ap": 0.4866817564669376
+    },
+    "knn": {
+      "val_auc": 0.9421778522421113,
+      "val_ap": 0.7539149170624927,
+      "test_auc": 0.9298614244245378,
+      "test_ap": 0.7100048872779907
+    },
+    "avg_knn": {
+      "val_auc": 0.9320915638113835,
+      "val_ap": 0.7265498116163192,
+      "test_auc": 0.9228456488487863,
+      "test_ap": 0.6833742851496385
+    },
+    "lof": {
+      "val_auc": 0.8935647759789653,
+      "val_ap": 0.6724481305748149,
+      "test_auc": 0.8782414379818713,
+      "test_ap": 0.6130455272313112
+    },
+    "ocsvm": {
+      "val_auc": 0.8678170390450912,
+      "val_ap": 0.6232432216021452,
+      "test_auc": 0.8544045484150938,
+      "test_ap": 0.566075113773316
+    },
+    "iforest": {
+      "val_auc": 0.9189938338981586,
+      "val_ap": 0.6660114946066408,
+      "test_auc": 0.9099013301674639,
+      "test_ap": 0.6320107069930209
+    }
+  },
+  "choice_counts": {
+    "raw_msvdd": 48,
+    "marginal_admission": 23,
+    "admission_lex": 9
+  },
+  "comparison": [
+    {
+      "reference": "raw_msvdd",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.0010820427387111466,
+      "bootstrap_ci": [
+        -0.0073699614048266145,
+        0.0046381150148781854
+      ],
+      "sign_flip_p": 0.7734375,
+      "wins": 4,
+      "ties": 0,
+      "losses": 4,
+      "holm_p": 1.0
+    },
+    {
+      "reference": "raw_msvdd",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.004450471522019379,
+      "bootstrap_ci": [
+        -0.009269303389783849,
+        0.00014728077839712026
+      ],
+      "sign_flip_p": 0.1328125,
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "holm_p": 0.796875
+    },
+    {
+      "reference": "marginal_admission",
+      "metric": "test_auc",
+      "dataset_mean_diff": 0.03443810571577306,
+      "bootstrap_ci": [
+        0.016862887826819162,
+        0.05554352597360496
+      ],
+      "sign_flip_p": 0.0078125,
+      "wins": 8,
+      "ties": 0,
+      "losses": 0,
+      "holm_p": 0.125
+    },
+    {
+      "reference": "marginal_admission",
+      "metric": "test_ap",
+      "dataset_mean_diff": 0.02850595931188502,
+      "bootstrap_ci": [
+        0.011775687257688404,
+        0.05215838025131522
+      ],
+      "sign_flip_p": 0.0078125,
+      "wins": 8,
+      "ties": 0,
+      "losses": 0,
+      "holm_p": 0.125
+    },
+    {
+      "reference": "admission_lex",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.0005103572639321842,
+      "bootstrap_ci": [
+        -0.007885287796457696,
+        0.006358170832934361
+      ],
+      "sign_flip_p": 0.9140625,
+      "wins": 4,
+      "ties": 0,
+      "losses": 4,
+      "holm_p": 1.0
+    },
+    {
+      "reference": "admission_lex",
+      "metric": "test_ap",
+      "dataset_mean_diff": 0.0024034756221233285,
+      "bootstrap_ci": [
+        -0.007598376036069703,
+        0.017321828133872313
+      ],
+      "sign_flip_p": 0.953125,
+      "wins": 3,
+      "ties": 0,
+      "losses": 5,
+      "holm_p": 1.0
+    },
+    {
+      "reference": "knn",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.13834159033813317,
+      "bootstrap_ci": [
+        -0.20939749827299975,
+        -0.07407533401665707
+      ],
+      "sign_flip_p": 0.0078125,
+      "wins": 0,
+      "ties": 0,
+      "losses": 8,
+      "holm_p": 0.125
+    },
+    {
+      "reference": "knn",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.22332313081105312,
+      "bootstrap_ci": [
+        -0.3013477350857896,
+        -0.14324340380822134
+      ],
+      "sign_flip_p": 0.0078125,
+      "wins": 0,
+      "ties": 0,
+      "losses": 8,
+      "holm_p": 0.125
+    },
+    {
+      "reference": "avg_knn",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.13132581476238164,
+      "bootstrap_ci": [
+        -0.19894249399886813,
+        -0.07054957111965937
+      ],
+      "sign_flip_p": 0.0078125,
+      "wins": 0,
+      "ties": 0,
+      "losses": 8,
+      "holm_p": 0.125
+    },
+    {
+      "reference": "avg_knn",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.1966925286827009,
+      "bootstrap_ci": [
+        -0.27329688749591263,
+        -0.12223228056192702
+      ],
+      "sign_flip_p": 0.0078125,
+      "wins": 0,
+      "ties": 0,
+      "losses": 8,
+      "holm_p": 0.125
+    },
+    {
+      "reference": "lof",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.08672160389546674,
+      "bootstrap_ci": [
+        -0.18996897621383282,
+        0.013988073375330553
+      ],
+      "sign_flip_p": 0.1640625,
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "holm_p": 0.8203125
+    },
+    {
+      "reference": "lof",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.1263637707643736,
+      "bootstrap_ci": [
+        -0.2898684504842457,
+        0.04569789032994025
+      ],
+      "sign_flip_p": 0.1953125,
+      "wins": 3,
+      "ties": 0,
+      "losses": 5,
+      "holm_p": 0.8203125
+    },
+    {
+      "reference": "ocsvm",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.06288471432868936,
+      "bootstrap_ci": [
+        -0.11441542783019637,
+        -0.01267103688887751
+      ],
+      "sign_flip_p": 0.0703125,
+      "wins": 1,
+      "ties": 0,
+      "losses": 7,
+      "holm_p": 0.5625
+    },
+    {
+      "reference": "ocsvm",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.07939335730637834,
+      "bootstrap_ci": [
+        -0.12397325766725896,
+        -0.03096923163627483
+      ],
+      "sign_flip_p": 0.0390625,
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "holm_p": 0.390625
+    },
+    {
+      "reference": "iforest",
+      "metric": "test_auc",
+      "dataset_mean_diff": -0.11838149608105929,
+      "bootstrap_ci": [
+        -0.20047074897757947,
+        -0.03540618928206411
+      ],
+      "sign_flip_p": 0.0546875,
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "holm_p": 0.4921875
+    },
+    {
+      "reference": "iforest",
+      "metric": "test_ap",
+      "dataset_mean_diff": -0.14532895052608324,
+      "bootstrap_ci": [
+        -0.26846935751778755,
+        -0.0037762560792482733
+      ],
+      "sign_flip_p": 0.09375,
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "holm_p": 0.65625
+    }
+  ]
+}

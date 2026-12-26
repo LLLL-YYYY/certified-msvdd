@@ -1,0 +1,2 @@
+{'dataset': 'BCWO', 'closed': 14455, 'open': 0, 'failed': 0, 'coverage_partition_verified': True, 'all_pruned_witnesses_valid': True, 'target': 0.9810634941668515, 'min_verified_bound': 0.9810634951668518, 'global_target_certified': True}
+{'dataset': 'segment', 'closed': 4687, 'open': 0, 'failed': 0, 'coverage_partition_verified': True, 'all_pruned_witnesses_valid': True, 'target': 0.911508592616523, 'min_verified_bound': 0.9115085936165231, 'global_target_certified': True}

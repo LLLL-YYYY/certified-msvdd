@@ -1,0 +1,197 @@
+iris 2 ours interval_complete 0.7683676374515099 0.7683681219028502 4.391918997999937
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+iris 2 scip_stress timelimit 0.3234747171619212 0.7683677752022433 24.113874045000102
+wine 2 ours interval_complete 0.9890604843541435 0.9890611239206635 4.497775598000089
+wine 2 scip_stress timelimit 0.30652099582777254 0.9890606559484958 24.090445116999945
+seeds 2 ours interval_complete 0.9090725001186751 0.9090730874946763 3.113866059999964
+seeds 2 scip_stress timelimit 0.24585273994134363 0.909072662317585 24.095777793000025
+glass 2 ours interval_complete 0.8917798753827809 0.8917804259828742 3.5916852939999444
+glass 2 scip_stress timelimit 0.48792270648975894 0.8917800298153155 24.138876997999887
+heart 2 ours interval_complete 0.9078114834682033 0.9078121413587201 1.3453859810001632
+heart 2 scip_stress timelimit 0.28433264408171843 0.9078116818756049 24.117884704000062
+ionosphere 2 ours interval_complete 0.8336823151603107 0.8336828727013642 3.521213941000042
+ionosphere 2 scip_stress timelimit 0.24520305746743246 0.833682458884919 24.206761371000084
+BCWO 2 ours interval_complete 0.9598859352990984 0.9598869144931287 8.245097867999903
+BCWO 2 scip_stress timelimit 0.20355352759832265 0.9598862789121492 24.872663598999907
+segment 2 ours timelimit 0.9138840176165103 1.646582383235559 11.41198687799988
+segment 2 scip_stress timelimit 0.1158515699148762 1.3955130786909546 27.82863367799996
+iris 3 ours timelimit 0.6750542409718036 0.8140546221747632 8.07272443099987
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+iris 3 scip_stress timelimit 0.0 0.8140540600984187 24.109945889999835
+wine 3 ours timelimit 1.1410141391679642 1.1945185016518172 8.057962778000046
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+wine 3 scip_stress timelimit 0.0 1.1945178917908663 24.10155054500001
+seeds 3 ours timelimit 0.941118556074798 1.1707373668829069 8.066120307999938
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+seeds 3 scip_stress timelimit 0.0 1.1707367719135848 24.115538578999974
+glass 3 ours timelimit 1.0354163600131867 1.045715075906783 8.092802830000096
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+glass 3 scip_stress timelimit 0.0 1.045714530351773 24.143372150000005
+heart 3 ours timelimit 1.1295105684548614 1.545155633819248 8.078300287000047
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+heart 3 scip_stress timelimit 0.0 1.5451551256460974 24.112880202000042
+ionosphere 3 ours timelimit 0.8733281427994369 1.3372012017939419 8.16824951600006
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+ionosphere 3 scip_stress timelimit 0.0 1.3372006631713185 24.223549789000003
+BCWO 3 ours timelimit 0.7781036049127578 1.0850209487862712 8.723679887000003
+malloc(): invalid size (unsorted)
+ISOLATED CASE 3 BCWO
+malloc(): invalid size (unsorted)
+ISOLATED STATUS 3 BCWO external_timeout
+ISOLATED CASE 3 segment
+segment 3 ours timelimit 0.6678027361631392 1.7175215350859556 11.586194135000028
+segment 3 scip_stress timelimit 0.0 1.7175206220906276 28.776371041999937
+ISOLATED STATUS 3 segment 0
+ISOLATED CASE 4 iris
+iris 4 ours timelimit 0.6481043193489312 0.8117551735036866 8.078769442000066
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+iris 4 scip_stress timelimit 0.0 0.8117544664052772 24.134890368000015
+ISOLATED STATUS 4 iris 0
+ISOLATED CASE 4 wine
+wine 4 ours timelimit 1.386779806576669 1.5133966956910367 8.060719081000002
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+wine 4 scip_stress timelimit 0.0 1.5133959659429816 24.118267928000023
+ISOLATED STATUS 4 wine 0
+ISOLATED CASE 4 seeds
+seeds 4 ours timelimit 1.0328461816534398 1.2126054989320172 8.065590363999945
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+seeds 4 scip_stress timelimit 0.0 1.212604752540713 24.121168933000035
+ISOLATED STATUS 4 seeds 0
+ISOLATED CASE 4 glass
+glass 4 ours timelimit 1.174335860647261 1.3420431656277472 8.096342090999997
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+glass 4 scip_stress timelimit 0.0 1.3420424036196978 24.163130740000042
+ISOLATED STATUS 4 glass 0
+ISOLATED CASE 4 heart
+heart 4 ours timelimit 1.3748380262404678 1.5196332433585655 8.078074197999968
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+heart 4 scip_stress timelimit 0.0 1.5196325117505016 24.14741525499994
+ISOLATED STATUS 4 heart 0
+ISOLATED CASE 4 ionosphere
+ionosphere 4 ours timelimit 0.8670945018529891 1.4968367602713626 8.176736436000283
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+ionosphere 4 scip_stress timelimit 0.0 1.4968359759840093 24.288502691000076
+ISOLATED STATUS 4 ionosphere 0
+ISOLATED CASE 4 BCWO
+BCWO 4 ours timelimit 0.7107051955536007 1.0762330116219647 8.720344863999799
+Fatal glibc error: malloc.c:4434 (_int_malloc): assertion failed: (unsigned long) (size) >= (unsigned long) (nb)
+ISOLATED STATUS 4 BCWO external_timeout
+ISOLATED CASE 4 segment
+segment 4 ours timelimit 0.6284414408728479 1.763106397025301 11.370058397000093
+segment 4 scip_stress timelimit 0.0 1.763105324036102 28.341026358000136
+ISOLATED STATUS 4 segment 0
+STAGE RECOVERY 3 BCWO
+STRESS_STAGE reference warm start
+STRESS_STAGE warm complete
+STRESS_STAGE model build
+STRESS_STAGE optimize
+double free or corruption (!prev)
+STAGE RECOVERY STATUS 3 137
+STAGE RECOVERY 4 BCWO
+STRESS_STAGE reference warm start
+STRESS_STAGE warm complete
+STRESS_STAGE model build
+STRESS_STAGE optimize
+munmap_chunk(): invalid pointer
+munmap_chunk(): invalid pointer
+STAGE RECOVERY STATUS 4 134

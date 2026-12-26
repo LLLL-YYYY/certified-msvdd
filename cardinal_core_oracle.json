@@ -1,0 +1,47 @@
+{
+  "checks": 20590,
+  "strict_vs_independent_min": 12216,
+  "contradictions": 0,
+  "cases": [
+    {
+      "case": 0,
+      "true": "9/100"
+    },
+    {
+      "case": 1,
+      "true": "1/4"
+    },
+    {
+      "case": 2,
+      "true": "9/40"
+    },
+    {
+      "case": 3,
+      "true": "7/20"
+    },
+    {
+      "case": 4,
+      "true": "169/640"
+    },
+    {
+      "case": 5,
+      "true": "13/30"
+    },
+    {
+      "case": 6,
+      "true": "333/1600"
+    },
+    {
+      "case": 7,
+      "true": "97/200"
+    },
+    {
+      "case": 8,
+      "true": "17/240"
+    },
+    {
+      "case": 9,
+      "true": "13/30"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "complete_prefix_covers": 8,
+  "total_closed": 48065,
+  "maximum_relative_target_width": 9.813136345182261e-07,
+  "rows": [
+    {
+      "dataset": "BCWO",
+      "closed": 14455,
+      "target": 0.9810634941668515,
+      "relative_width": 2.736128338995544e-07
+    },
+    {
+      "dataset": "glass",
+      "closed": 2119,
+      "target": 0.92093481208831,
+      "relative_width": 5.668640908800091e-07
+    },
+    {
+      "dataset": "heart",
+      "closed": 6133,
+      "target": 0.8848596513554564,
+      "relative_width": 5.688737515664542e-07
+    },
+    {
+      "dataset": "ionosphere",
+      "closed": 2753,
+      "target": 0.8349310578091611,
+      "relative_width": 7.269160534533014e-07
+    },
+    {
+      "dataset": "iris",
+      "closed": 6284,
+      "target": 0.761246004307202,
+      "relative_width": 9.813136345182261e-07
+    },
+    {
+      "dataset": "seeds",
+      "closed": 6223,
+      "target": 0.8924995142588474,
+      "relative_width": 6.691898154440873e-07
+    },
+    {
+      "dataset": "segment",
+      "closed": 4687,
+      "target": 0.911508592616523,
+      "relative_width": 3.127336217056469e-07
+    },
+    {
+      "dataset": "wine",
+      "closed": 5411,
+      "target": 0.955991576194559,
+      "relative_width": 7.40946923623333e-07
+    }
+  ]
+}

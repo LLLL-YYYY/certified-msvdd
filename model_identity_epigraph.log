@@ -1,0 +1,17 @@
+iris conditional_core_table interval_complete 6.836669437570101e-07 7.146441656999741 None
+iris scip_kernel_shared_epigraph timelimit 10.545057720994036 12.102084576999914 True
+wine conditional_core_table interval_complete 7.399008901171064e-07 3.8928935330004606 None
+wine scip_kernel_shared_epigraph timelimit 3.83825074089495 12.090251609000461 True
+seeds conditional_core_table interval_complete 6.680693673947296e-07 3.032585001999905 None
+seeds scip_kernel_shared_epigraph timelimit 6.20183547703258 12.08866077599987 True
+glass conditional_core_table interval_complete 5.657782382607616e-07 2.457667807999769 None
+Cannot set feasibility tolerance to small value 1e-11 without GMP - using 1e-10.
+glass scip_kernel_shared_epigraph timelimit 4.409080940985928 12.127728621000188 True
+heart conditional_core_table interval_complete 5.677436295039649e-07 1.8693975629998931 None
+heart scip_kernel_shared_epigraph timelimit 14.200402368453524 12.10680944700016 True
+ionosphere conditional_core_table interval_complete 7.257183506742194e-07 5.64547417499989 None
+ionosphere scip_kernel_shared_epigraph timelimit 47.865716075296305 12.253480145999674 True
+BCWO conditional_core_table timelimit 0.08430937684555927 12.695726530000229 None
+BCWO scip_kernel_shared_epigraph timelimit 2.64297735473707 12.812616988000173 True
+segment conditional_core_table timelimit 0.2959358280444576 15.370978020000166 None
+segment scip_kernel_shared_epigraph timelimit 1e+20 15.95788671299988 True

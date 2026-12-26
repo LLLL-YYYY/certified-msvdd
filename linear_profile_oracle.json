@@ -1,0 +1,117 @@
+{
+  "cases": [
+    {
+      "t": 0,
+      "true": "1/12",
+      "dual": 0.08333333302289246,
+      "primal": 0.08333333333333336,
+      "status": "interval_complete"
+    },
+    {
+      "t": 1,
+      "true": "15/64",
+      "dual": 0.23437499999999997,
+      "primal": 0.23437500000000003,
+      "status": "interval_complete"
+    },
+    {
+      "t": 2,
+      "true": "5/16",
+      "dual": 0.31249999999999994,
+      "primal": 0.31250000000000006,
+      "status": "interval_complete"
+    },
+    {
+      "t": 3,
+      "true": "11/64",
+      "dual": 0.17187499999999997,
+      "primal": 0.17187500000000003,
+      "status": "interval_complete"
+    },
+    {
+      "t": 4,
+      "true": "1/4",
+      "dual": 0.24999999999999994,
+      "primal": 0.25000000003880496,
+      "status": "interval_complete"
+    },
+    {
+      "t": 5,
+      "true": "15/64",
+      "dual": 0.23437499985448076,
+      "primal": 0.23437500000000003,
+      "status": "interval_complete"
+    },
+    {
+      "t": 6,
+      "true": "17/128",
+      "dual": 0.13281249999999997,
+      "primal": 0.13281250000000003,
+      "status": "interval_complete"
+    },
+    {
+      "t": 7,
+      "true": "9/32",
+      "dual": 0.2812499999999999,
+      "primal": 0.28125000000000006,
+      "status": "interval_complete"
+    },
+    {
+      "t": 8,
+      "true": "65/288",
+      "dual": 0.22569444423425006,
+      "primal": 0.22569444625893956,
+      "status": "interval_complete"
+    },
+    {
+      "t": 9,
+      "true": "23/128",
+      "dual": 0.17968749999999997,
+      "primal": 0.17968750000000003,
+      "status": "interval_complete"
+    },
+    {
+      "t": 10,
+      "true": "3/16",
+      "dual": 0.18749999999999997,
+      "primal": 0.18750000000000003,
+      "status": "interval_complete"
+    },
+    {
+      "t": 11,
+      "true": "65/288",
+      "dual": 0.2256944444444444,
+      "primal": 0.2256944480931364,
+      "status": "interval_complete"
+    },
+    {
+      "t": 12,
+      "true": "3/128",
+      "dual": 0.023437499999999997,
+      "primal": 0.023437500000000003,
+      "status": "interval_complete"
+    },
+    {
+      "t": 13,
+      "true": "11/32",
+      "dual": 0.34374999999999994,
+      "primal": 0.34375000000000006,
+      "status": "interval_complete"
+    },
+    {
+      "t": 14,
+      "true": "13/64",
+      "dual": 0.20312499997635308,
+      "primal": 0.20312500000000003,
+      "status": "interval_complete"
+    },
+    {
+      "t": 15,
+      "true": "71/384",
+      "dual": 0.18489583302289245,
+      "primal": 0.18489583333333337,
+      "status": "interval_complete"
+    }
+  ],
+  "contradictions": 0
+}

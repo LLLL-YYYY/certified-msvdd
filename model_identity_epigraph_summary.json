@@ -1,0 +1,85 @@
+{
+  "n": 8,
+  "new_interval": 6,
+  "reference_optimal": 0,
+  "avg_gap_candidate": 0.04753114447092957,
+  "avg_gap_epigraph": 0.8777770093523165,
+  "mean_total_candidate": 6.513895536000007,
+  "mean_total_epigraph": 12.69243985962504,
+  "tight_lower": 8,
+  "warm": 8,
+  "rows": [
+    {
+      "dataset": "iris",
+      "candidate_gap": 6.836669437570101e-07,
+      "epigraph_gap": 0.9133828496862726,
+      "candidate_total": 7.146441656999741,
+      "epigraph_total": 12.102084576999914,
+      "candidate_status": "interval_complete",
+      "epigraph_status": "timelimit"
+    },
+    {
+      "dataset": "wine",
+      "candidate_gap": 7.399008901171064e-07,
+      "epigraph_gap": 0.7933137297851112,
+      "candidate_total": 3.8928935330004606,
+      "epigraph_total": 12.090251609000461,
+      "candidate_status": "interval_complete",
+      "epigraph_status": "timelimit"
+    },
+    {
+      "dataset": "seeds",
+      "candidate_gap": 6.680693673947296e-07,
+      "epigraph_gap": 0.8611465086658663,
+      "candidate_total": 3.032585001999905,
+      "epigraph_total": 12.08866077599987,
+      "candidate_status": "interval_complete",
+      "epigraph_status": "timelimit"
+    },
+    {
+      "dataset": "glass",
+      "candidate_gap": 5.657782382607616e-07,
+      "epigraph_gap": 0.8151257097258879,
+      "candidate_total": 2.457667807999769,
+      "epigraph_total": 12.127728621000188,
+      "candidate_status": "interval_complete",
+      "epigraph_status": "timelimit"
+    },
+    {
+      "dataset": "heart",
+      "candidate_gap": 5.677436295039649e-07,
+      "epigraph_gap": 0.9342122678228985,
+      "candidate_total": 1.8693975629998931,
+      "epigraph_total": 12.10680944700016,
+      "candidate_status": "interval_complete",
+      "epigraph_status": "timelimit"
+    },
+    {
+      "dataset": "ionosphere",
+      "candidate_gap": 7.257183506742194e-07,
+      "epigraph_gap": 0.9795357547107442,
+      "candidate_total": 5.64547417499989,
+      "epigraph_total": 12.253480145999674,
+      "candidate_status": "interval_complete",
+      "epigraph_status": "timelimit"
+    },
+    {
+      "dataset": "BCWO",
+      "candidate_gap": 0.08430937684555927,
+      "epigraph_gap": 0.7254992544217518,
+      "candidate_total": 12.695726530000229,
+      "epigraph_total": 12.812616988000173,
+      "candidate_status": "timelimit",
+      "epigraph_status": "timelimit"
+    },
+    {
+      "dataset": "segment",
+      "candidate_gap": 0.2959358280444576,
+      "epigraph_gap": 1.0,
+      "candidate_total": 15.370978020000166,
+      "epigraph_total": 15.95788671299988,
+      "candidate_status": "timelimit",
+      "epigraph_status": "timelimit"
+    }
+  ]
+}

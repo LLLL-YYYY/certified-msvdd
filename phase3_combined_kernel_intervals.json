@@ -1,0 +1,74 @@
+[
+  {
+    "dataset": "iris",
+    "lower": 0.7529583740979432,
+    "upper": 0.7612467513290183,
+    "gap": 0.010887898328110959,
+    "lower_source": "profile_mass_long_results.jsonl",
+    "upper_source": "kernel_adaptive_core_results.jsonl",
+    "upper_auc": 0.9933333333333334
+  },
+  {
+    "dataset": "wine",
+    "lower": 0.955991577194559,
+    "upper": 0.9559922845341012,
+    "gap": 7.399008901171064e-07,
+    "lower_source": "profile_mass_long_results.jsonl",
+    "upper_source": "profile_mass_long_results.jsonl",
+    "upper_auc": 0.9692307692307692
+  },
+  {
+    "dataset": "seeds",
+    "lower": 0.8924995152588474,
+    "upper": 0.8925001115108323,
+    "gap": 6.680693673947296e-07,
+    "lower_source": "profile_mass_long_results.jsonl",
+    "upper_source": "profile_mass_long_results.jsonl",
+    "upper_auc": 0.7392857142857143
+  },
+  {
+    "dataset": "glass",
+    "lower": 0.92093481308831,
+    "upper": 0.9209353341334809,
+    "gap": 5.657782382607616e-07,
+    "lower_source": "profile_mass_results.jsonl",
+    "upper_source": "profile_mass_results.jsonl",
+    "upper_auc": 0.9725609756097561
+  },
+  {
+    "dataset": "heart",
+    "lower": 0.8848596523554564,
+    "upper": 0.8848601547291722,
+    "gap": 5.677436295039649e-07,
+    "lower_source": "profile_mass_results.jsonl",
+    "upper_source": "profile_mass_results.jsonl",
+    "upper_auc": 0.8133333333333334
+  },
+  {
+    "dataset": "ionosphere",
+    "lower": 0.8349310588091611,
+    "upper": 0.8349316647343917,
+    "gap": 7.257183506742194e-07,
+    "lower_source": "profile_mass_results.jsonl",
+    "upper_source": "kernel_occupancy_results.jsonl",
+    "upper_auc": 0.9705014749262536
+  },
+  {
+    "dataset": "BCWO",
+    "lower": 0.9407759891276828,
+    "upper": 0.9812067355103617,
+    "gap": 0.041205125198869985,
+    "lower_source": "kernel_adaptive_core_results.jsonl",
+    "upper_source": "kernel_occupancy_results.jsonl",
+    "upper_auc": 0.9926289926289926
+  },
+  {
+    "dataset": "segment",
+    "lower": 0.8898399086678387,
+    "upper": 0.9194896496451087,
+    "gap": 0.03224586702929587,
+    "lower_source": "kernel_adaptive_core_results.jsonl",
+    "upper_source": "kernel_adaptive_core_results.jsonl",
+    "upper_auc": 0.76
+  }
+]

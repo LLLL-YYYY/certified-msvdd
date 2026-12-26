@@ -1,0 +1,16 @@
+('iris', 'linear') interval_target 6.029108429438884e-07 None
+('wine', 'rbf') interval_target 6.78190353126781e-07 None
+('iris', 'rbf') interval_open 0.036645630992897235 None
+('wine', 'linear') interval_open 0.17774769849136193 None
+('seeds', 'linear') interval_open 0.0711754638425572 None
+('glass', 'linear') interval_target 4.249961840242515e-07 None
+('seeds', 'rbf') interval_open 0.04819546975759271 None
+('glass', 'rbf') interval_open 0.10272050065371023 None
+('heart', 'linear') interval_open 0.07511192628003642 None
+('heart', 'rbf') interval_target 7.887402807620864e-07 None
+('ionosphere', 'linear') interval_open 0.22698051567704045 None
+('ionosphere', 'rbf') interval_open 0.11045576782555931 None
+('BCWO', 'linear') interval_target 2.864248513402311e-07 None
+('BCWO', 'rbf') interval_open 0.2613827678838156 None
+('segment', 'linear') interval_open 0.2007189071391993 None
+('segment', 'rbf') interval_open 0.21360756120457103 None

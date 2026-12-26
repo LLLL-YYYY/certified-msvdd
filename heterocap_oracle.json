@@ -1,0 +1,168 @@
+{
+  "cases": [
+    {
+      "t": 0,
+      "model": "Euclidean",
+      "exact": "901/7296",
+      "lb": 0.12349232373107091,
+      "ub": 0.12349232456140839,
+      "status": "interval_complete"
+    },
+    {
+      "t": 1,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "97749/123200",
+      "lb": 0.7934172061446422,
+      "ub": 0.7934172166639475,
+      "status": "interval_complete"
+    },
+    {
+      "t": 2,
+      "model": "Euclidean",
+      "exact": "6275/7488",
+      "lb": 0.8380074770541552,
+      "ub": 0.8380076075848417,
+      "status": "interval_complete"
+    },
+    {
+      "t": 3,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "1533/6080",
+      "lb": 0.25213815633407005,
+      "ub": 0.25213815789473887,
+      "status": "interval_complete"
+    },
+    {
+      "t": 4,
+      "model": "Euclidean",
+      "exact": "2011/4862",
+      "lb": 0.4136157929897308,
+      "ub": 0.41361579596874143,
+      "status": "interval_complete"
+    },
+    {
+      "t": 5,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "20646239/26239200",
+      "lb": 0.7868471203550584,
+      "ub": 0.7868474907313127,
+      "status": "interval_complete"
+    },
+    {
+      "t": 6,
+      "model": "Euclidean",
+      "exact": "335/5184",
+      "lb": 0.0646219104528427,
+      "ub": 0.06462191358024802,
+      "status": "interval_complete"
+    },
+    {
+      "t": 7,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "41211/140800",
+      "lb": 0.2926917597651481,
+      "ub": 0.2926917613636368,
+      "status": "interval_complete"
+    },
+    {
+      "t": 8,
+      "model": "Euclidean",
+      "exact": "29129/33856",
+      "lb": 0.8603792512734459,
+      "ub": 0.8603792958525883,
+      "status": "interval_complete"
+    },
+    {
+      "t": 9,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "6921/12800",
+      "lb": 0.5407031224415911,
+      "ub": 0.5407031250000057,
+      "status": "interval_complete"
+    },
+    {
+      "t": 10,
+      "model": "Euclidean",
+      "exact": "663/3200",
+      "lb": 0.20718749891966579,
+      "ub": 0.20718751322105597,
+      "status": "interval_complete"
+    },
+    {
+      "t": 11,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "57317791/35995648",
+      "lb": 1.5923533570021389,
+      "ub": 1.5923542503403072,
+      "status": "interval_complete"
+    },
+    {
+      "t": 12,
+      "model": "Euclidean",
+      "exact": "2727/20944",
+      "lb": 0.13020435383299925,
+      "ub": 0.13020435446906184,
+      "status": "interval_complete"
+    },
+    {
+      "t": 13,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "174437653/189177856",
+      "lb": 0.9220828299270584,
+      "ub": 0.9220829028823453,
+      "status": "interval_complete"
+    },
+    {
+      "t": 14,
+      "model": "Euclidean",
+      "exact": "697/1024",
+      "lb": 0.6806640618660819,
+      "ub": 0.680664470705895,
+      "status": "interval_complete"
+    },
+    {
+      "t": 15,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "26179/67584",
+      "lb": 0.3873549904674291,
+      "ub": 0.3873549952651541,
+      "status": "interval_complete"
+    },
+    {
+      "t": 16,
+      "model": "Euclidean",
+      "exact": "12861/40000",
+      "lb": 0.3215249994131269,
+      "ub": 0.32152500504018694,
+      "status": "interval_complete"
+    },
+    {
+      "t": 17,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "800876701/739840000",
+      "lb": 1.082499864265358,
+      "ub": 1.0825000689902573,
+      "status": "interval_complete"
+    },
+    {
+      "t": 18,
+      "model": "Euclidean",
+      "exact": "267/3136",
+      "lb": 0.08514030463993548,
+      "ub": 0.08514030612244958,
+      "status": "interval_complete"
+    },
+    {
+      "t": 19,
+      "model": "nonlinear_rational_Hilbert",
+      "exact": "42663/52000",
+      "lb": 0.8204423040151595,
+      "ub": 0.8204423076923094,
+      "status": "interval_complete"
+    }
+  ],
+  "subsets": 960,
+  "partitions": 960,
+  "conditional": 26430,
+  "contradictions": 0
+}
